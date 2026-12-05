@@ -15,6 +15,7 @@
                 <sourceRootElem>../../../Docs</sourceRootElem>
                 <sourceRootElem>../../../HW/Production/V0.1/Sch</sourceRootElem>
                 <sourceRootElem>../../CLib</sourceRootElem>
+                <sourceRootElem>../Docs</sourceRootElem>
             </sourceRootList>
             <confList>
                 <confElem>

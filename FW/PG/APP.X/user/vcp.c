@@ -3,28 +3,37 @@
 
 static bool vcp_is_opened=false;
 
-int i=0;
-// USB status variables
-uint8_t cdcData;
-volatile RETURN_CODE_t status=SUCCESS;
-
 void VCP_Tasks(void)
 {
     if(SUCCESS==USBDevice_Handle())
     {
         if(true==USB_CDCDataTerminalReady())
         {
-            vcp_is_opened=true;
             USB_CDCVirtualSerialPortHandler();
+
+            if(vcp_is_opened==false)
+            {
+                vcp_is_opened=true;
+                VCP_PortOpenedCallback();
+            }
         }
         else
         {
-            vcp_is_opened=false;
+            goto CLOSE_PORT;
         }
     }
     else
     {
+        goto CLOSE_PORT;
+    }
+    
+    return;
+    
+CLOSE_PORT:
+    if(vcp_is_opened==true)
+    {
         vcp_is_opened=false;
+        VCP_PortClosedCallback();
     }
 }
 

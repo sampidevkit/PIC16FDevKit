@@ -2,6 +2,11 @@
 #include "bld.h"
 #include "vcp.h"
 
+ISR(BADISR_vect) // VECTOR_DEFAULT
+{
+    ;
+}
+
 int main(void)
 {
     SYSTEM_Initialize();
@@ -13,19 +18,6 @@ int main(void)
         ClrWdt();
         BLD_Tasks();
         VCP_Tasks();
-
-#if(0) // Echo test
-        if(VCP_IsOpenned())
-        {
-            if(VCP_IsTxReady())
-            {
-                if(VCP_IsRxReady())
-                {
-                    VCP_TxByte(VCP_RxByte());
-                }
-            }
-        }
-#endif
     }
 
     POWER_LowPowerModeEnter(POWER_PDOWN_MODE);

@@ -9,7 +9,7 @@
 #define SRAM_SIZE           0x2000U
 
 #define BOOT_BEGIN_ADDR     ((uint32_t) FLASHSTART)
-#define BOOT_PAGE_COUNT     0x27UL // FUSE.BOOTSIZE in configure bits
+#define BOOT_PAGE_COUNT     0x1EUL // FUSE.BOOTSIZE in configure bits
 #define BOOT_END_ADDR       ((BOOT_PAGE_COUNT*(uint32_t) PROGMEM_PAGE_SIZE)+BOOT_BEGIN_ADDR-1)
 
 #define APPCODE_BEGIN_ADDR  (BOOT_END_ADDR+1UL)

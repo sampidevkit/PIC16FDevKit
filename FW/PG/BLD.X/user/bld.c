@@ -97,19 +97,18 @@ static void Jump2App(void) // <editor-fold defaultstate="collapsed" desc="Jump t
 
     if(0xFFFF!=tmp16)
     {
+        func_ptr_t jump_func;
+
         ccp_write_io((void *) &(CPUINT.CTRLA), (CPUINT.CTRLA|CPUINT_IVSEL_bm));
         ccp_write_io((void *) &NVMCTRL.CTRLB, 0x01); // Enable Boot Section Lock
-
-        uint16_t word_addr=(uint16_t) (AppCodeMem()->BEGIN_ADDR>>1);
-        func_ptr_t jump_func=(func_ptr_t) word_addr;
-
+        tmp16=(uint16_t) (AppCodeMem()->BEGIN_ADDR>>1);
+        jump_func=(func_ptr_t) tmp16;
         jump_func();
     }
 } // </editor-fold>
 
 void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
 {
-#if(1)
     if(VCP_IsOpenned())
     {
         if(TaskCxt.DoNext==WAIT_PORT_OPEN)
@@ -179,6 +178,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
                     if(tmp16==crc16_ccitt_calc(&FrameCxt.Data[0], 516))
                     {
                         tmp32=make32(&FrameCxt.Data[0]);
+                        tmp32=swap_endian(tmp32);
 
                         if((tmp32>=AppCodeMem()->BEGIN_ADDR)&&(tmp32<AppCodeMem()->END_ADDR))
                         {
@@ -187,6 +187,11 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
                             while(!FLASH_IsBusy());
                             FLASH_RowWrite(tmp32, &FrameCxt.Data[4]);
                             while(!FLASH_IsBusy());
+                            TaskCxt.DoNext=REP_OK;
+                        }
+                        else if((tmp32>=EepromMem()->BEGIN_ADDR)&&(tmp32<=EepromMem()->END_ADDR))
+                        {
+#warning "Programming EEPROM data doesn't support"
                             TaskCxt.DoNext=REP_OK;
                         }
                         else if(tmp32==0xFFFFFFFF)
@@ -292,10 +297,8 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
             NoInitMem()->BootCnt=0xAA;
             SoftReset();
             while(1);
-            break;
         }
     }
-#endif
 } // </editor-fold>
 
 void BLD_Init(void) // <editor-fold defaultstate="collapsed" desc="BLD init">

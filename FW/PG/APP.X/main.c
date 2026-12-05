@@ -1,17 +1,34 @@
 #include "hardware.h"
-#include "app.h"
 #include "vcp.h"
+#include "app_icsp.h"
+#include "app_uart.h"
+
+ISR(BADISR_vect) // VECTOR_DEFAULT
+{
+    ;
+}
+
+void VCP_PortOpenedCallback(void)
+{
+    
+}
+
+void VCP_PortClosedCallback(void)
+{
+    
+}
 
 int main(void)
 {
     SYSTEM_Initialize();
-    APP_Init();
+    Tick_Timer_Init(NULL);
     VCP_Init();
+    APP_ICSP_Init();
+    APP_UART_Init();
 
     while(1)
     {
         ClrWdt();
-        APP_Tasks();
         VCP_Tasks();
     }
 

@@ -1,12 +1,14 @@
 #ifndef VCP_H
 #define VCP_H
 
-#include "system/task_manager.h"
+#include "common/libdef.h"
 
 void VCP_Init(void);
 void VCP_Deinit(void);
 void VCP_Tasks(void);
 
+void VCP_PortOpenedCallback(void);
+void VCP_PortClosedCallback(void);
 bool VCP_IsOpenned(void);
 bool VCP_IsRxReady(void);
 uint8_t VCP_RxByte(void);

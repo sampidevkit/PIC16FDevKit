@@ -46,11 +46,16 @@ extern "C" {
 #include "../usb/usb0.h"
 #include "../nvm/nvm.h"
 #include "../timer/rtc.h"
+#include "../uart/usart0.h"
+#include "../uart/usart1.h"
+#include "../vref/vref.h"
 #include "../usb/usb_device.h"
 #include "../system/interrupt.h"
 #include "../system/clock.h"
 #include "../system/syscfg.h"
 #include "../reset/rstctrl.h"
+#include "../adc/adc0.h"
+#include "../i2c_client/twi0.h"
 /**
  * @ingroup systemdriver
  * @brief Initializes the System module. This routine is called only once during system initialization, before calling any other API.
