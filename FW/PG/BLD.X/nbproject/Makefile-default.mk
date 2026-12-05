@@ -102,8 +102,8 @@ ifneq ($(INFORMATION_MESSAGE), )
 endif
 	${MAKE}  -f nbproject/Makefile-default.mk ${DISTDIR}/BLD.X.${IMAGE_TYPE}.${OUTPUT_SUFFIX}
 	@echo "--------------------------------------"
-	@echo "User defined post-build step: [copy ${ImagePath} ".\LastBuild.${OUTPUT_SUFFIX}"]"
-	@copy ${ImagePath} ".\LastBuild.${OUTPUT_SUFFIX}"
+	@echo "User defined post-build step: [copy ${ImagePath} ".\Bld.${OUTPUT_SUFFIX}"]"
+	@copy ${ImagePath} ".\Bld.${OUTPUT_SUFFIX}"
 	@echo "--------------------------------------"
 
 MP_PROCESSOR_OPTION=AVR64DU28

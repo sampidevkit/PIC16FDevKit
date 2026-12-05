@@ -18,6 +18,7 @@ typedef enum
     WAIT_PORT_OPEN=0,
     GET_NEW_CMD,
     REP_OK,
+    REP_SKIP,
     REP_ERR,
     PUT_REPORT,
     TASK_EXCEPT
@@ -48,7 +49,10 @@ static bool BLD_TRIG_GetValue(void) // <editor-fold defaultstate="collapsed" des
     if(BT_FNC_N_GetValue()==0)
         return 1;
 
-    return 1;
+    if(NoInitMem()->BootCnt==0xAA)
+        return 1;
+
+    return 0;
 } // </editor-fold>
 
 static uint16_t crc16_ccitt_update(uint16_t crc, const uint8_t *data, uint16_t len) // <editor-fold defaultstate="collapsed" desc="CRC16-CCITT">
@@ -174,14 +178,15 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
 
                     if(tmp16==crc16_ccitt_calc(&FrameCxt.Data[0], 516))
                     {
-                        tmp32=make32(&FrameCxt.Data[0])>>1;
+                        tmp32=make32(&FrameCxt.Data[0]);
 
-                        if((tmp32<AppCodeMem()->BEGIN_ADDR)||(tmp32>AppCodeMem()->END_ADDR))
+                        if((tmp32>=AppCodeMem()->BEGIN_ADDR)&&(tmp32<AppCodeMem()->END_ADDR))
                         {
-                            //                            FLASH_PageErase(tmp32);
-                            //                            while(!FLASH_IsBusy());
-                            //                            FLASH_RowWrite(tmp32, &FrameCxt.Data[4]);
-                            //                            while(!FLASH_IsBusy());
+                            tmp32>>=1;
+                            FLASH_PageErase(tmp32);
+                            while(!FLASH_IsBusy());
+                            FLASH_RowWrite(tmp32, &FrameCxt.Data[4]);
+                            while(!FLASH_IsBusy());
                             TaskCxt.DoNext=REP_OK;
                         }
                         else if(tmp32==0xFFFFFFFF)
@@ -190,7 +195,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
                         }
                         else
                         {
-                            TaskCxt.DoNext=REP_OK;
+                            TaskCxt.DoNext=REP_SKIP;
                         }
                     }
                     else
@@ -237,14 +242,25 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
             break;
         }
 
+        case REP_SKIP: // Skip
+        {
+            FrameCxt.Data[0]='\n';
+            FrameCxt.Data[1]='S';
+            FrameCxt.Data[2]='K';
+            FrameCxt.Data[3]='\r';
+            FrameCxt.Data[4]='\0';
+            FrameCxt.Len=0;
+            TaskCxt.DoNext=PUT_REPORT;
+            break;
+        }
+
         case REP_ERR: // Error
         {
             FrameCxt.Data[0]='\n';
             FrameCxt.Data[1]='E';
             FrameCxt.Data[2]='R';
-            FrameCxt.Data[3]='R';
-            FrameCxt.Data[4]='\r';
-            FrameCxt.Data[5]='\0';
+            FrameCxt.Data[3]='\r';
+            FrameCxt.Data[4]='\0';
             FrameCxt.Len=0;
             TaskCxt.DoNext=PUT_REPORT;
             break;
@@ -271,7 +287,9 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
         default:
         {
             LED_TGRDY_SetLow();
+            NoInitMem()->BootCnt=0x00;
             Jump2App();
+            NoInitMem()->BootCnt=0xAA;
             SoftReset();
             while(1);
             break;
@@ -295,6 +313,8 @@ void BLD_Init(void) // <editor-fold defaultstate="collapsed" desc="BLD init">
     {
         LED_BUSY_SetLow();
         Jump2App();
-        while(1); // waiting for WDT
+        NoInitMem()->BootCnt=0xAA;
+        SoftReset();
+        while(1);
     }
 } // </editor-fold>

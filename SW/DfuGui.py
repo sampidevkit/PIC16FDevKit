@@ -1,3 +1,4 @@
+import json
 import queue
 import threading
 import time
@@ -9,19 +10,77 @@ from tkinter import filedialog, messagebox, scrolledtext, ttk
 import serial
 import serial.tools.list_ports
 
-PAGE_SIZE = 512
-ADDR_SIZE = 4
+DEFAULT_PAGE_SIZE = 512
+DEFAULT_ADDR_SIZE = 4
 CRC_SIZE = 2
-PAYLOAD_BEFORE_CRC = ADDR_SIZE + PAGE_SIZE  # 516 bytes
-DECODED_CHUNK_SIZE = PAYLOAD_BEFORE_CRC + CRC_SIZE  # 518 bytes
 RESPONSE_TIMEOUT_SEC = 5.0
 
+ACK_OK = b"\nOK\r"
+ACK_SKIP = b"\nSK\r"
+NAK_ERR = b"\nER\n"
+
 # Các vùng nhớ tham khảo trên AVR-Dx (byte-addressed):
-# - Flash thông thường: 0x00000000 .. 0x0001FFFF (tối đa 128 KB cho DA/DB; EA/EB/DU có thể có vùng map riêng)
+# - Flash thông thường: 0x00000000 .. 0x0001FFFF (128 KB)
 # - Fuses / Lockbits / UserRow / BootRow / EEPROM: thường nằm quanh 0x1040 .. 0x17FF
 FLASH_128K_LIMIT = 0x20000
 SPECIAL_NVM_MIN = 0x1040
 SPECIAL_NVM_MAX = 0x17FF
+
+
+def load_nvm_config(config_path: Path) -> tuple[int, int, list[str]]:
+    """
+    Đọc PAGE_SIZE và ADDR_SIZE từ file cấu hình JSON bên ngoài.
+    Nếu file không tồn tại hoặc giá trị không phù hợp, trả về mặc định (512, 4) kèm cảnh báo.
+    """
+    warnings: list[str] = []
+    page_size = DEFAULT_PAGE_SIZE
+    addr_size = DEFAULT_ADDR_SIZE
+
+    if not config_path.exists():
+        warnings.append(
+            f"Không tìm thấy file cấu hình '{config_path.name}'. Dùng mặc định PAGE_SIZE={DEFAULT_PAGE_SIZE}, ADDR_SIZE={DEFAULT_ADDR_SIZE}."
+        )
+        return page_size, addr_size, warnings
+
+    try:
+        raw_text = config_path.read_text(encoding="utf-8")
+        data = json.loads(raw_text)
+        if not isinstance(data, dict):
+            raise ValueError("Nội dung cấu hình phải là một JSON object.")
+
+        if "PAGE_SIZE" in data:
+            ps = data["PAGE_SIZE"]
+            if type(ps) is int and 1 <= ps <= 65536:
+                page_size = ps
+            else:
+                warnings.append(
+                    f"PAGE_SIZE={ps!r} không phù hợp (cần số nguyên 1..65536). Dùng mặc định {DEFAULT_PAGE_SIZE}."
+                )
+        else:
+            warnings.append(
+                f"Thiếu khóa 'PAGE_SIZE' trong {config_path.name}. Dùng mặc định {DEFAULT_PAGE_SIZE}."
+            )
+
+        if "ADDR_SIZE" in data:
+            az = data["ADDR_SIZE"]
+            if type(az) is int and 1 <= az <= 8:
+                addr_size = az
+            else:
+                warnings.append(
+                    f"ADDR_SIZE={az!r} không phù hợp (cần số nguyên 1..8). Dùng mặc định {DEFAULT_ADDR_SIZE}."
+                )
+        else:
+            warnings.append(
+                f"Thiếu khóa 'ADDR_SIZE' trong {config_path.name}. Dùng mặc định {DEFAULT_ADDR_SIZE}."
+            )
+
+    except Exception as exc:
+        warnings.append(
+            f"Lỗi đọc file cấu hình '{config_path.name}' ({exc}). Dùng mặc định PAGE_SIZE={DEFAULT_PAGE_SIZE}, ADDR_SIZE={DEFAULT_ADDR_SIZE}."
+        )
+        return DEFAULT_PAGE_SIZE, DEFAULT_ADDR_SIZE, warnings
+
+    return page_size, addr_size, warnings
 
 
 def crc16_ccitt(data: bytes, poly: int = 0x1021, init: int = 0xFFFF) -> int:
@@ -47,7 +106,7 @@ def classify_avr_dx_address(addr: int) -> str:
     Phân loại địa chỉ byte trên AVR-Dx:
     - 'flash_128k': trong 128 KB Flash đầu (0x00000 .. 0x1FFFF)
     - 'special_nvm': vùng Fuse / Lockbits / UserRow / BootRow / EEPROM (0x1040 .. 0x17FF)
-    - 'flash_above_128k': trên 128 KB nhưng dưới 0x10000000 (ví dụ chip >128KB hoặc mapped section)
+    - 'flash_above_128k': trên 128 KB nhưng dưới 0x10000000
     - 'invalid': không phù hợp với các vùng nhớ AVR-Dx
     """
     if 0x00000 <= addr < FLASH_128K_LIMIT:
@@ -64,7 +123,7 @@ def parse_intel_hex(hex_path: str) -> tuple[dict[int, int], list[str], list[str]
     Giải mã file Intel HEX cho AVR-Dx core.
     Trả về:
       - memory: dict {địa_chỉ_byte: giá_trị_byte}
-      - console_warnings: cảnh báo chỉ ghi vào Console Log (ví dụ vùng EEPROM/Fuse hoặc địa chỉ lẻ)
+      - console_warnings: cảnh báo chỉ ghi vào Console Log
       - popup_warnings: cảnh báo nghiêm trọng khi địa chỉ không phù hợp với mọi vùng nhớ AVR-Dx
     """
     memory: dict[int, int] = {}
@@ -153,12 +212,13 @@ def parse_intel_hex(hex_path: str) -> tuple[dict[int, int], list[str], list[str]
 
 def build_avr_dx_pages_and_eof(
     memory: dict[int, int],
+    page_size: int,
+    addr_size: int,
 ) -> tuple[list[bytes], bytes, int, list[str], list[str]]:
     """
-    Tạo danh sách các page (mỗi page 518 bytes: 4B addr0 + 512B data + 2B CRC16-CCITT),
-    bỏ qua các page có toàn bộ 512 byte dữ liệu là 0xFF,
-    và tạo 1 mảng dữ liệu giả báo kết thúc (516B 0xFF + 2B CRC16-CCITT).
-    Trả về (pages, eof_chunk, skipped_0xff_pages, console_warnings, popup_warnings).
+    Tạo danh sách các page (mỗi page gồm: addr_size byte địa chỉ + page_size byte dữ liệu + 2B CRC16-CCITT),
+    bỏ qua các page có toàn bộ page_size byte dữ liệu là 0xFF,
+    và tạo 1 mảng dữ liệu giả báo kết thúc ((addr_size + page_size) byte 0xFF + 2B CRC16-CCITT).
     """
     console_warnings: list[str] = []
     popup_warnings: list[str] = []
@@ -166,78 +226,85 @@ def build_avr_dx_pages_and_eof(
     if not memory:
         raise ValueError("Tệp HEX không chứa dữ liệu bộ nhớ hợp lệ.")
 
+    payload_before_crc = addr_size + page_size
     sorted_addrs = sorted(memory.keys())
     min_addr = sorted_addrs[0]
     max_addr = sorted_addrs[-1]
 
-    if (min_addr % PAGE_SIZE) != 0:
-        console_warnings.append(
-            f"Địa chỉ bắt đầu 0x{min_addr:08X} không chia hết cho 512 byte (page size). "
-            f"Sẽ căn về đầu page 0x{(min_addr // PAGE_SIZE) * PAGE_SIZE:08X} và đệm 0xFF."
+    max_representable_addr = (1 << (addr_size * 8)) - 1
+    if max_addr > max_representable_addr:
+        popup_warnings.append(
+            f"Địa chỉ cao nhất 0x{max_addr:X} vượt quá giới hạn biểu diễn của ADDR_SIZE={addr_size} byte (tối đa 0x{max_representable_addr:X})."
         )
 
-    start_page_addr = (min_addr // PAGE_SIZE) * PAGE_SIZE
-    end_page_addr = (max_addr // PAGE_SIZE) * PAGE_SIZE
+    if (min_addr % page_size) != 0:
+        console_warnings.append(
+            f"Địa chỉ bắt đầu 0x{min_addr:08X} không chia hết cho PAGE_SIZE={page_size} byte. "
+            f"Sẽ căn về đầu page 0x{(min_addr // page_size) * page_size:08X} và đệm 0xFF."
+        )
+
+    start_page_addr = (min_addr // page_size) * page_size
+    end_page_addr = (max_addr // page_size) * page_size
 
     pages: list[bytes] = []
     skipped_0xff_count = 0
     curr_page = start_page_addr
 
     while curr_page <= end_page_addr:
-        page_data = bytes(memory.get(curr_page + offset, 0xFF) for offset in range(PAGE_SIZE))
+        page_data = bytes(memory.get(curr_page + offset, 0xFF) for offset in range(page_size))
 
         if is_all_0xff(page_data):
             skipped_0xff_count += 1
         else:
-            addr_bytes = curr_page.to_bytes(ADDR_SIZE, byteorder="big")
-            raw_516 = addr_bytes + page_data
-            crc_val = crc16_ccitt(raw_516)
+            addr_bytes = curr_page.to_bytes(addr_size, byteorder="big")
+            raw_payload = addr_bytes + page_data
+            crc_val = crc16_ccitt(raw_payload)
             crc_bytes = crc_val.to_bytes(CRC_SIZE, byteorder="big")
-            pages.append(raw_516 + crc_bytes)
+            pages.append(raw_payload + crc_bytes)
 
-        curr_page += PAGE_SIZE
+        curr_page += page_size
 
     if not pages:
         raise ValueError("Tất cả các page sau giải mã đều toàn 0xFF, không có page nào cần truyền.")
 
-    # Mảng dữ liệu giả báo kết thúc: 516 byte 0xFF + 2 byte CRC16-CCITT của 516 byte đó
-    eof_payload = bytes([0xFF] * PAYLOAD_BEFORE_CRC)
+    # Mảng dữ liệu giả báo kết thúc: (addr_size + page_size) byte 0xFF + 2 byte CRC16-CCITT
+    eof_payload = bytes([0xFF] * payload_before_crc)
     eof_crc = crc16_ccitt(eof_payload).to_bytes(CRC_SIZE, byteorder="big")
     eof_chunk = eof_payload + eof_crc
 
     return pages, eof_chunk, skipped_0xff_count, console_warnings, popup_warnings
 
 
-def wrap_frame(chunk_518: bytes) -> bytes:
+def wrap_frame(chunk: bytes) -> bytes:
     """
     Đóng khung truyền:
-    ['\n'] + [Hex ASCII của mảng 518 byte] + ['\r']
+    ['\n'] + [Hex ASCII của mảng dữ liệu] + ['\r']
     """
-    hex_ascii = chunk_518.hex().upper().encode("ascii")
+    hex_ascii = chunk.hex().upper().encode("ascii")
     return b"\n" + hex_ascii + b"\r"
 
 
-def format_chunk_detail(label: str, chunk_518: bytes) -> str:
-    """Định dạng chi tiết 1 mảng 518 byte (4B addr + 512B data + 2B CRC16-CCITT) để ghi vào tệp log."""
-    addr_bytes = chunk_518[:ADDR_SIZE]
-    data_512 = chunk_518[ADDR_SIZE : ADDR_SIZE + PAGE_SIZE]
-    crc_bytes = chunk_518[ADDR_SIZE + PAGE_SIZE :]
+def format_chunk_detail(label: str, chunk: bytes, page_size: int, addr_size: int) -> str:
+    """Định dạng chi tiết 1 mảng đã giải mã để ghi vào tệp log."""
+    addr_bytes = chunk[:addr_size]
+    data_bytes = chunk[addr_size : addr_size + page_size]
+    crc_bytes = chunk[addr_size + page_size :]
 
     addr_val = int.from_bytes(addr_bytes, byteorder="big")
     crc_val = int.from_bytes(crc_bytes, byteorder="big")
-    hex_ascii_full = chunk_518.hex().upper()
+    hex_ascii_full = chunk.hex().upper()
 
     data_lines = []
-    for row_off in range(0, PAGE_SIZE, 32):
-        row_hex = data_512[row_off : row_off + 32].hex().upper()
+    for row_off in range(0, len(data_bytes), 32):
+        row_hex = data_bytes[row_off : row_off + 32].hex().upper()
         data_lines.append(f"    +0x{row_off:03X}: {row_hex}")
 
     return (
-        f"--- {label} ---\n"
-        f"  Address (4B) : 0x{addr_val:08X} ({addr_bytes.hex().upper()})\n"
+        f"--- {label} (Total {len(chunk)}B) ---\n"
+        f"  Address ({addr_size}B) : 0x{addr_val:08X} ({addr_bytes.hex().upper()})\n"
         f"  CRC16   (2B) : 0x{crc_val:04X} ({crc_bytes.hex().upper()})\n"
         f"  Hex ASCII    : {hex_ascii_full}\n"
-        f"  Data (512B)  :\n" + "\n".join(data_lines)
+        f"  Data ({len(data_bytes)}B)  :\n" + "\n".join(data_lines)
     )
 
 
@@ -247,6 +314,10 @@ class AvrDxFlasherGUI:
         self.root.title("AVR-Dx Serial Page Flasher")
         self.root.geometry("780x500")
 
+        self.config_path = Path(__file__).resolve().parent / "config.json"
+        self.page_size = DEFAULT_PAGE_SIZE
+        self.addr_size = DEFAULT_ADDR_SIZE
+
         self.current_hex_path: str = ""
         self.page_chunks: list[bytes] = []
         self.eof_chunk: bytes | None = None
@@ -255,10 +326,10 @@ class AvrDxFlasherGUI:
         self.is_downloading = False
 
         self._build_ui()
+        self._load_external_config()
         self.scan_serial_ports()
         self._poll_logs()
 
-        # Đăng ký xử lý khi đóng cửa sổ GUI
         self.root.protocol("WM_DELETE_WINDOW", self.on_close)
 
     def _build_ui(self) -> None:
@@ -312,6 +383,17 @@ class AvrDxFlasherGUI:
         self.txt_log = scrolledtext.ScrolledText(row4, wrap=tk.WORD, state=tk.NORMAL)
         self.txt_log.pack(fill=tk.BOTH, expand=True, padx=4, pady=4)
 
+    def _load_external_config(self) -> None:
+        ps, az, cfg_warnings = load_nvm_config(self.config_path)
+        self.page_size = ps
+        self.addr_size = az
+        self.log(
+            f"[CONFIG] Đang sử dụng PAGE_SIZE={self.page_size}, ADDR_SIZE={self.addr_size} "
+            f"(gói giải mã={self.addr_size + self.page_size + CRC_SIZE} bytes)."
+        )
+        for w in cfg_warnings:
+            self.log(f"[CONFIG][WARN] {w}")
+
     def log(self, msg: str) -> None:
         timestamped = f"[{datetime.now().strftime('%H:%M:%S.%f')[:-3]}] {msg}"
         self.log_queue.put(timestamped)
@@ -342,6 +424,9 @@ class AvrDxFlasherGUI:
         if not path:
             return
 
+        # Nạp lại cấu hình mỗi lần chọn file HEX để áp dụng thay đổi nếu có
+        self._load_external_config()
+
         self.current_hex_path = path
         self.txt_hex_path.delete(0, tk.END)
         self.txt_hex_path.insert(0, path)
@@ -349,7 +434,7 @@ class AvrDxFlasherGUI:
         try:
             memory, p_console_warns, p_popup_warns = parse_intel_hex(path)
             pages, eof_chunk, skipped_0xff, b_console_warns, b_popup_warns = (
-                build_avr_dx_pages_and_eof(memory)
+                build_avr_dx_pages_and_eof(memory, self.page_size, self.addr_size)
             )
 
             self.page_chunks = pages
@@ -370,7 +455,6 @@ class AvrDxFlasherGUI:
             for w in popup_warns:
                 self.log(f"[ERR_ADDR] {w}")
 
-            # Chỉ bật cửa sổ cảnh báo khi có địa chỉ không phù hợp với tất cả vùng nhớ AVR-Dx
             if popup_warns:
                 messagebox.showwarning(
                     "Cảnh báo địa chỉ bộ nhớ AVR-Dx",
@@ -423,10 +507,15 @@ class AvrDxFlasherGUI:
             daemon=True,
         ).start()
 
-    def _wait_for_response(self, ser: serial.Serial, timeout_sec: float = RESPONSE_TIMEOUT_SEC) -> bytes:
+    def _wait_for_response(
+        self, ser: serial.Serial, timeout_sec: float = RESPONSE_TIMEOUT_SEC
+    ) -> bytes:
         """
-        Đọc phản hồi từ MCU cho đến khi nhận được '\nOK\r' hoặc '\nERR\r',
-        hoặc hết thời gian timeout_sec. Trả về ngay khi phát hiện chuỗi phản hồi.
+        Đọc phản hồi từ MCU cho đến khi nhận được một trong các bản tin:
+        - '\nOK\r' (thành công, dữ liệu đã ghi vào MCU)
+        - '\nSK\r' (thành công, dữ liệu bị bỏ qua)
+        - '\nER\n' (lỗi)
+        Hoặc hết thời gian timeout_sec. Trả về ngay khi nhận đủ bản tin.
         """
         deadline = time.monotonic() + timeout_sec
         buf = bytearray()
@@ -436,7 +525,7 @@ class AvrDxFlasherGUI:
             chunk = ser.read(waiting if waiting > 0 else 1)
             if chunk:
                 buf.extend(chunk)
-                if b"\nOK\r" in buf or b"\nERR\r" in buf:
+                if ACK_OK in buf or ACK_SKIP in buf or NAK_ERR in buf:
                     return bytes(buf)
 
         return bytes(buf)
@@ -458,11 +547,16 @@ class AvrDxFlasherGUI:
                 )
                 return False
 
-            if b"\nOK\r" in resp:
-                self.log(f"[RX] Nhận OK cho {label}.")
+            if ACK_OK in resp:
+                self.log(f"[RX] Nhận [OK] cho {label}: thành công, dữ liệu đã được ghi vào MCU.")
                 return True
-            elif b"\nERR\r" in resp:
-                self.log(f"[RX] Nhận ERR cho {label} (lần {attempt}/{max_retries}).")
+            elif ACK_SKIP in resp:
+                self.log(f"[RX] Nhận [SK] cho {label}: thành công, dữ liệu bị bỏ qua.")
+                return True
+            elif NAK_ERR in resp:
+                self.log(
+                    f"[RX] Nhận [ER] cho {label}: lỗi (lần {attempt}/{max_retries})."
+                )
             else:
                 self.log(f"[RX] Phản hồi không hợp lệ ({resp!r}) cho {label}.")
 
@@ -482,7 +576,7 @@ class AvrDxFlasherGUI:
                 if not ok:
                     return
 
-            self.log("[DONE] Đã truyền toàn bộ page có dữ liệu và mảng báo kết thúc thành công!")
+            self.log("[DONE] Đã truyền toàn bộ dữ liệu và mảng báo kết thúc thành công!")
 
         except Exception as exc:
             self.log(f"[ERR] Lỗi truyền Serial: {exc}")
@@ -509,12 +603,13 @@ class AvrDxFlasherGUI:
         sections: list[str] = []
         sections.append("============================================================")
         sections.append("AVR-Dx SERIAL PAGE FLASHER - SESSION LOG")
-        sections.append(f"Saved At : {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
-        sections.append(f"HEX File : {self.current_hex_path or '(Chưa chọn tệp HEX)'}")
-        sections.append(f"Pages    : {len(self.page_chunks)}")
+        sections.append(f"Saved At  : {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+        sections.append(f"HEX File  : {self.current_hex_path or '(Chưa chọn tệp HEX)'}")
+        sections.append(f"PAGE_SIZE : {self.page_size}")
+        sections.append(f"ADDR_SIZE : {self.addr_size}")
+        sections.append(f"Pages     : {len(self.page_chunks)}")
         sections.append("============================================================\n")
 
-        # Phần 1: Console Log
         sections.append("=== CONSOLE LOG ===")
         if self.console_history:
             sections.extend(self.console_history)
@@ -522,14 +617,21 @@ class AvrDxFlasherGUI:
             sections.append("(Không có nội dung Console Log)")
         sections.append("")
 
-        # Phần 2: Toàn bộ dữ liệu đã giải mã
         sections.append("=== DECODED DATA (PAGES + EOF DUMMY) ===")
         if self.page_chunks:
             total_pages = len(self.page_chunks)
             for idx, chunk in enumerate(self.page_chunks, start=1):
-                sections.append(format_chunk_detail(f"Page {idx}/{total_pages}", chunk))
+                sections.append(
+                    format_chunk_detail(
+                        f"Page {idx}/{total_pages}", chunk, self.page_size, self.addr_size
+                    )
+                )
             if self.eof_chunk is not None:
-                sections.append(format_chunk_detail("EOF Dummy (516B 0xFF + 2B CRC16)", self.eof_chunk))
+                sections.append(
+                    format_chunk_detail(
+                        "EOF Dummy", self.eof_chunk, self.page_size, self.addr_size
+                    )
+                )
         else:
             sections.append("(Chưa có dữ liệu page đã giải mã)")
 
@@ -550,4 +652,3 @@ if __name__ == "__main__":
     root = tk.Tk()
     app = AvrDxFlasherGUI(root)
     root.mainloop()
-    
