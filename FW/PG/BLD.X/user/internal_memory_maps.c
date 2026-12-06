@@ -36,9 +36,9 @@ const inter_memmap_t *AppCodeMem(void)
     return &APPCODEMEM;
 }
 
+#if(APPDATA_PAGE_COUNT>0)
 const inter_memmap_t *AppDataMem(void)
 {
-    #ifdef APPDATA_BEGIN_ADDR
     static const inter_memmap_t APPDATAMEM={
         .BEGIN_ADDR=APPDATA_BEGIN_ADDR,
         .PAGE_COUNT=APPDATA_PAGE_COUNT,
@@ -46,10 +46,8 @@ const inter_memmap_t *AppDataMem(void)
     };
 
     return &APPDATAMEM;
-    #endif
-
-    return NULL;
 }
+#endif
 
 const inter_memmap_t *EepromMem(void)
 {
@@ -89,6 +87,6 @@ void Display_InterMemMap(void) // <editor-fold defaultstate="collapsed" desc="Di
     __dbh((EepromMem()->BEGIN_ADDR), 4);
     __dbc('-');
     __dbh((EepromMem()->END_ADDR), 4);
-    __dbsu(":", (EepromMem()->PAGE_COUNT*PROGMEM_PAGE_SIZE));
+    __dbsu(":", (EepromMem()->END_ADDR-EepromMem()->BEGIN_ADDR+1));
 #endif
 } // </editor-fold>

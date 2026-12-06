@@ -117,7 +117,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
             TaskCxt.Cnt=0;
             FrameCxt.DgCnt=0;
             FrameCxt.Len=0xFFFF;
-            LED_TGRDY_SetLow();
+            LED_BUSY_SetLow();
             Tick_Timer_Reset(TaskCxt.Tick);
         }
     }
@@ -126,11 +126,11 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
         TaskCxt.DoNext=WAIT_PORT_OPEN;
         TaskCxt.Cnt=0;
         Tick_Timer_Reset(TaskCxt.Tick);
-        LED_BUSY_SetHigh();
+        LED_TGRDY_SetHigh();
     }
     else if(Tick_Timer_Is_Over_Ms(TaskCxt.Tick, 100))
     {
-        LED_TGRDY_Toggle();
+        LED_BUSY_Toggle();
 
         if(TaskCxt.Cnt<300)
         {
@@ -154,7 +154,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
             if(VCP_IsRxReady())
             {
                 tmp8=VCP_RxByte();
-                LED_TGRDY_SetHigh();
+                LED_BUSY_SetHigh();
 
                 if(FrameCxt.Len==0xFFFF) // Find start byte
                 {
@@ -178,20 +178,13 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
                     if(tmp16==crc16_ccitt_calc(&FrameCxt.Data[0], 516))
                     {
                         tmp32=make32(&FrameCxt.Data[0]);
-                        tmp32=swap_endian(tmp32);
 
                         if((tmp32>=AppCodeMem()->BEGIN_ADDR)&&(tmp32<AppCodeMem()->END_ADDR))
                         {
-                            tmp32>>=1;
-                            FLASH_PageErase(tmp32);
-                            while(!FLASH_IsBusy());
+                            FLASH_PageErase(FLASH_ErasePageAddressGet(tmp32));
+                            while(FLASH_IsBusy());
                             FLASH_RowWrite(tmp32, &FrameCxt.Data[4]);
-                            while(!FLASH_IsBusy());
-                            TaskCxt.DoNext=REP_OK;
-                        }
-                        else if((tmp32>=EepromMem()->BEGIN_ADDR)&&(tmp32<=EepromMem()->END_ADDR))
-                        {
-#warning "Programming EEPROM data doesn't support"
+                            while(FLASH_IsBusy());
                             TaskCxt.DoNext=REP_OK;
                         }
                         else if(tmp32==0xFFFFFFFF)
@@ -281,7 +274,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
                 {
                     TaskCxt.DoNext=GET_NEW_CMD;
                     FrameCxt.Len=0xFFFF;
-                    LED_TGRDY_SetLow();
+                    LED_BUSY_SetLow();
                 }
             }
 
@@ -291,7 +284,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
         case TASK_EXCEPT:
         default:
         {
-            LED_TGRDY_SetLow();
+            LED_BUSY_SetLow();
             NoInitMem()->BootCnt=0x00;
             Jump2App();
             NoInitMem()->BootCnt=0xAA;
@@ -310,11 +303,11 @@ void BLD_Init(void) // <editor-fold defaultstate="collapsed" desc="BLD init">
         TaskCxt.DoNext=WAIT_PORT_OPEN;
         TaskCxt.Cnt=0;
         Tick_Timer_Reset(TaskCxt.Tick);
-        LED_BUSY_SetHigh();
+        LED_TGRDY_SetHigh();
     }
     else
     {
-        LED_BUSY_SetLow();
+        LED_TGRDY_SetLow();
         Jump2App();
         NoInitMem()->BootCnt=0xAA;
         SoftReset();
