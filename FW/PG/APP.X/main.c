@@ -30,6 +30,7 @@ int main(void)
     {
         ClrWdt();
         VCP_Tasks();
+        APP_ICSP_Tasks();
     }
 
     POWER_LowPowerModeEnter(POWER_PDOWN_MODE);

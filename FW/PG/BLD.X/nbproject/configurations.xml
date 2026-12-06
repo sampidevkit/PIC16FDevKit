@@ -22,7 +22,6 @@
         </logicalFolder>
         <logicalFolder name="system" displayName="system" projectFiles="true">
           <itemPath>../../CLib/system/system_tick.h</itemPath>
-          <itemPath>../../CLib/system/task_manager.h</itemPath>
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="MCC Generated Files"
@@ -128,7 +127,6 @@
         </logicalFolder>
         <logicalFolder name="system" displayName="system" projectFiles="true">
           <itemPath>../../CLib/system/system_tick.c</itemPath>
-          <itemPath>../../CLib/system/task_manager.c</itemPath>
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="mcc_generated_files"
@@ -354,6 +352,7 @@
         <property key="opt-xc8-linker-serial" value=""/>
         <property key="program-the-device-with-default-config-words" value="false"/>
         <property key="remove-unused-sections" value="true"/>
+        <appendMe value="-Wall -Wextra"/>
       </HI-TECH-LINK>
       <PK5Tool>
         <property key="AutoSelectMemRanges" value="auto"/>
@@ -495,7 +494,7 @@
       </Tool>
       <XC8-CO>
         <property key="coverage-enable" value=""/>
-        <property key="stack-guidance" value="false"/>
+        <property key="stack-guidance" value="true"/>
       </XC8-CO>
       <XC8-config-global>
         <property key="advanced-elf" value="true"/>

@@ -24,22 +24,30 @@ typedef enum
     TASK_EXCEPT
 } bld_task_t;
 
-typedef void (*func_ptr_t)(void);
+typedef struct
+{
+    tick_timer_t Tick;
+    uint16_t Cnt;
+    bld_task_t ToDo;
+    bld_task_t DoNext;
+    /* AVR64DU28/32 Silicon Errata Issues, 
+     USART ? Universal Synchronous and Asynchronous Receiver and Transmitter, 
+     Receiver Non-Functional after Detection of Inconsistent Synchronization Field
+     */
+    uint8_t Rfu;
+} taskcxt_t;
 
-static struct
+typedef struct
 {
     uint8_t DgCnt;
     uint16_t Len;
     uint8_t Data[518];
-} FrameCxt;
+} framecxt_t;
 
-static struct
-{
-    tick_timer_t Tick;
-    uint16_t Cnt;
-    bld_task_t DoNext;
-} TaskCxt;
+typedef void (*func_ptr_t)(void);
 
+static taskcxt_t TaskCxt;
+static framecxt_t FrameCxt;
 static uint8_t tmp8;
 static uint16_t tmp16;
 static uint32_t tmp32;
@@ -170,6 +178,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
                     if(FrameCxt.Len!=518)
                     {
                         TaskCxt.DoNext=REP_ERR;
+                        TaskCxt.ToDo=GET_NEW_CMD;
                         break;
                     }
 
@@ -186,19 +195,23 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
                             FLASH_RowWrite(tmp32, &FrameCxt.Data[4]);
                             while(FLASH_IsBusy());
                             TaskCxt.DoNext=REP_OK;
+                            TaskCxt.ToDo=GET_NEW_CMD;
                         }
                         else if(tmp32==0xFFFFFFFF)
                         {
-                            TaskCxt.DoNext=TASK_EXCEPT;
+                            TaskCxt.DoNext=REP_OK;
+                            TaskCxt.ToDo=TASK_EXCEPT;
                         }
                         else
                         {
                             TaskCxt.DoNext=REP_SKIP;
+                            TaskCxt.ToDo=GET_NEW_CMD;
                         }
                     }
                     else
                     {
                         TaskCxt.DoNext=REP_ERR;
+                        TaskCxt.ToDo=GET_NEW_CMD;
                     }
                 }
                 else if(is_hex_data(tmp8))
@@ -272,7 +285,7 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
 
                 if(FrameCxt.Data[FrameCxt.Len]=='\0')
                 {
-                    TaskCxt.DoNext=GET_NEW_CMD;
+                    TaskCxt.DoNext=TaskCxt.ToDo;
                     FrameCxt.Len=0xFFFF;
                     LED_BUSY_SetLow();
                 }
@@ -300,6 +313,7 @@ void BLD_Init(void) // <editor-fold defaultstate="collapsed" desc="BLD init">
 
     if(BLD_TRIG_GetValue())
     {
+        //TaskCxt.ToDo=GET_NEW_CMD;
         TaskCxt.DoNext=WAIT_PORT_OPEN;
         TaskCxt.Cnt=0;
         Tick_Timer_Reset(TaskCxt.Tick);

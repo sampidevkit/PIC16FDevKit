@@ -46,6 +46,3 @@ typedef struct {
 #define apptask_check_timer(ms)         Tick_Timer_Is_Over_Ms(AppTask.Tick, ms)
 
 #endif
-
-#endif	/* APP_COMMON_H */
-
