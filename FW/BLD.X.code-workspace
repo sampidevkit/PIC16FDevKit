@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "PG/BLD.X"
+		},
+		{
+			"name": "system",
+			"path": "CLib/system"
+		}
+	],
+	"settings": {
+		"mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/BLD/default",
+		"mplab.clangd.arguments": [
+			"--header-insertion=never"
+		],
+		"mplab.project.workspace.addExternalProjectFoldersToWorkspace": "never",
+		"mplab.clangd.path": "/opt/microchip/xc8/v4.00/bin/xc8-clangd",
+		"memory-inspector.debugTypes": [
+			"arm-debugger",
+			"embedded-debug",
+			"gdb",
+			"gdbtarget",
+			"mplab-core-da"
+		]
+	}
+}

@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "/mnt/backup/Github/Pic16DevKit/p877A/FW/PG/BLD.X/cmake/BLD/default",
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/BLD/default",
+    "mplab.clangd.arguments": [
+        "--header-insertion=never"
+    ],
+    "mplab.clangd.path": "/opt/microchip/xc8/v4.00/bin/xc8-clangd"
+}
