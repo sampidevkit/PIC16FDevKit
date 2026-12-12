@@ -563,7 +563,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_RXD" input
+		(pin "MCU_RXD" output
 			(at 101.6 29.845 180)
 			(uuid "bf6892f6-eddc-4c8f-a299-3fb87a2a5828")
 			(effects

@@ -65,8 +65,8 @@
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.16,
+          "thermal_relief_spoke_width": 0.25
         }
       },
       "diff_pair_dimensions": [
@@ -171,7 +171,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -203,7 +203,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
+          "td_enabled": true,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 1.5,
@@ -216,10 +216,14 @@
       "track_widths": [
         0.0,
         0.16,
+        0.2,
         0.25,
         0.32,
+        0.45,
         0.5,
+        0.65,
         0.75,
+        0.8,
         1.0,
         1.5,
         2.0
@@ -520,7 +524,9 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "SAMPI"
+    ],
     "pinned_symbol_libs": []
   },
   "meta": {
@@ -552,7 +558,6 @@
         "bus_width": 12,
         "clearance": 0.16,
         "diff_pair_gap": 0.16,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
         "line_style": 0,
         "microvia_diameter": 0.48,
@@ -744,7 +749,7 @@
         "uuid": "17281b91-3f9a-4e36-96b2-66002b412b3a"
       }
     ],
-    "used_designators": "#PWR201-235,#PWR301-319,#PWR401-438,BT301,BT401,C14,C21-22,C201-218,C301-307,C401-408,D201-205,D301-302,D401-408,F201-202,J201-202,J301,J401-403,L201-202,MD401,Q201-203,Q301,Q401-404,R33-35,R201-210,R301-312,R401-417,TP401-403,U6,U201-203,U301,U401-403",
+    "used_designators": "#PWR201-235,#PWR301-319,#PWR401-438,BT301-302,BT401,C14,C21-22,C201-218,C301-307,C401-408,D201-205,D301-302,D401-408,F201-202,J201-202,J301,J401-403,L201-202,MD401,Q201-203,Q301,Q401-404,R33-35,R201-210,R301-312,R401-417,TP401-403,U6,U201-203,U301,U401-403",
     "variants": []
   },
   "sheets": [

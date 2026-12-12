@@ -10490,7 +10490,7 @@
 	)
 	(global_label "RD6"
 		(shape output)
-		(at 62.23 55.88 180)
+		(at 62.23 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10501,7 +10501,7 @@
 		)
 		(uuid "05e9b829-b80c-48ac-9e1a-b62aaee51aff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 55.88 0)
+			(at 57.6764 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10516,7 +10516,7 @@
 	)
 	(global_label "PWM1"
 		(shape output)
-		(at 113.03 105.41 0)
+		(at 113.03 101.6 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10527,7 +10527,7 @@
 		)
 		(uuid "08d2f780-74c1-4a81-8b6b-90ab6a240cee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.3648 105.41 0)
+			(at 118.3648 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10777,7 +10777,7 @@
 	)
 	(global_label "RD7"
 		(shape output)
-		(at 62.23 52.07 180)
+		(at 62.23 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10788,7 +10788,7 @@
 		)
 		(uuid "3575a148-0c0f-476f-812e-d249d328c706")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 52.07 0)
+			(at 57.6764 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11040,7 +11040,7 @@
 	)
 	(global_label "RD0"
 		(shape output)
-		(at 62.23 78.74 180)
+		(at 62.23 52.07 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11051,7 +11051,7 @@
 		)
 		(uuid "51a034da-8165-4c48-8a23-faf6ddb4359c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 78.74 0)
+			(at 57.6764 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11092,7 +11092,7 @@
 	)
 	(global_label "PWM2"
 		(shape output)
-		(at 113.03 101.6 0)
+		(at 113.03 105.41 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11103,7 +11103,7 @@
 		)
 		(uuid "5a130a9b-2c85-4698-b302-8231ae637d76")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.3648 101.6 0)
+			(at 118.3648 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11275,7 +11275,7 @@
 	)
 	(global_label "RD5"
 		(shape output)
-		(at 62.23 59.69 180)
+		(at 62.23 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11286,7 +11286,7 @@
 		)
 		(uuid "73509fcf-43bd-4fe9-a01d-b5efa442251e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 59.69 0)
+			(at 57.6764 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11379,7 +11379,7 @@
 	)
 	(global_label "RD3"
 		(shape output)
-		(at 62.23 67.31 180)
+		(at 62.23 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11390,7 +11390,7 @@
 		)
 		(uuid "8cb358bf-a510-42ee-be1f-6768c0167fdf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 67.31 0)
+			(at 57.6764 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11484,7 +11484,7 @@
 	)
 	(global_label "RD4"
 		(shape output)
-		(at 62.23 63.5 180)
+		(at 62.23 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11495,7 +11495,7 @@
 		)
 		(uuid "997cac42-c194-40e6-b337-7b94cd720ccd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 63.5 0)
+			(at 57.6764 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11562,7 +11562,7 @@
 	)
 	(global_label "RD2"
 		(shape output)
-		(at 62.23 71.12 180)
+		(at 62.23 59.69 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11573,7 +11573,7 @@
 		)
 		(uuid "af5d80f4-004a-4470-9137-6eead070d855")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 71.12 0)
+			(at 57.6764 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11771,7 +11771,7 @@
 	)
 	(global_label "RD1"
 		(shape output)
-		(at 62.23 74.93 180)
+		(at 62.23 55.88 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11782,7 +11782,7 @@
 		)
 		(uuid "e02ae718-b0ea-443e-9041-962ec389573f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 74.93 0)
+			(at 57.6764 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11997,7 +11997,7 @@
 		)
 		(uuid "485ed96f-7436-4a9f-a7a6-7fcd7f8577ce")
 	)
-	(hierarchical_label "MCU_TXD"
+	(hierarchical_label "MCU_RXD"
 		(shape output)
 		(at 113.03 120.65 0)
 		(effects
