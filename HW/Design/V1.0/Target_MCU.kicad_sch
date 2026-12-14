@@ -152,316 +152,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CERCAP_1"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -1.905 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.5)
-						(bold yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "CerCap"
-				(at -1.905 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CERCAP_1_0_1"
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0.635 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -1.27) (xy 0.635 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 -1.27) (xy 1.905 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CERCAP_1_1_1"
-				(pin bidirectional line
-					(at -2.54 -2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "CERCAP_3"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at -1.905 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.5)
-						(bold yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "CerCap"
-				(at -1.905 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CERCAP_3_0_1"
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0.635 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -1.27) (xy 0.635 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 -1.27) (xy 1.905 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CERCAP_3_1_1"
-				(pin bidirectional line
-					(at -2.54 -2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "CERCAP_4"
 			(pin_names
 				(hide yes)
@@ -3149,246 +2839,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RES_13"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.5)
-						(bold yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "RES"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RES_13_0_1"
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0.635 -1.905) (xy 0.635 -3.175) (xy 1.27 -1.905) (xy 1.27 -3.175) (xy 1.905 -1.905)
-						(xy 1.905 -3.175) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "RES_13_1_1"
-				(pin bidirectional line
-					(at -2.54 -2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "RES_14"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.5)
-						(bold yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "RES"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RES_14_0_1"
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0.635 -1.905) (xy 0.635 -3.175) (xy 1.27 -1.905) (xy 1.27 -3.175) (xy 1.905 -1.905)
-						(xy 1.905 -3.175) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "RES_14_1_1"
-				(pin bidirectional line
-					(at -2.54 -2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "RES_2"
 			(pin_names
 				(hide yes)
@@ -5449,193 +4899,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SAMPI:CDS"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.5)
-						(bold yes)
-					)
-				)
-			)
-			(property "Value" "CDS"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "SAMPI:CDS-5MM"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "CDS PHOTORESISTOR 16-33KOHM"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MNP" "PDV-P8103"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-				)
-			)
-			(property "NFT" "Advanced Photonix"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-				)
-			)
-			(symbol "CDS_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.635 0.635) (xy -0.635 -0.635) (xy 0 0.635) (xy 0 -0.635) (xy 0.635 0.635)
-						(xy 0.635 -0.635) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 2.54) (xy 0 1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.175) (xy 0 1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.905) (xy 0.635 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CDS_1_1"
-				(pin bidirectional line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "SAMPI:CERCAP"
 			(pin_names
 				(hide yes)
@@ -5784,187 +5047,6 @@
 						(effects
 							(font
 								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "SAMPI:DS18B20"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U403"
-				(at 5.08 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.254)
-						(bold yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "DS18B20"
-				(at 5.08 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "SAMPI:TO-92-SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Temperature Sensor Digital -55°C ~ 125°C 9 b, 10 b, 11 b, 12 b TO-92"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MNP" "FT18B20"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-				)
-			)
-			(property "MFT" "NYFEA"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-				)
-			)
-			(symbol "DS18B20_1_1"
-				(rectangle
-					(start -2.54 -1.905)
-					(end 3.81 -10.795)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "T°C"
-					(at 2.54 -6.35 900)
-					(effects
-						(font
-							(size 1.27 1.27)
-							(bold yes)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.905 -13.335 90)
-					(length 2.54)
-					(name "EP"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "0"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -8.89 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -5.08 -6.35 0)
-					(length 2.54)
-					(name "DQ"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
 							)
 						)
 					)
@@ -7216,105 +6298,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SAMPI:TESTPOINT"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP1"
-				(at 0 4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.5 1.5)
-						(bold yes)
-					)
-				)
-			)
-			(property "Value" "TP"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TESTPOINT_1_1"
-				(circle
-					(center 0 0.762)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "SAMPI:XTAL-4P"
 			(pin_names
 				(hide yes)
@@ -7708,19 +6691,20 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U4"
-				(at 20.32 5.08 0)
+			(property "Reference" "U402"
+				(at 1.27 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(face "Consolas")
-						(size 1.016 1.016)
+						(size 1.27 1.27)
+						(bold yes)
 					)
 				)
 			)
 			(property "Value" "PIC16F877A"
-				(at 20.32 2.54 0)
+				(at 36.83 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -7773,7 +6757,9 @@
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(face "Consolas")
+						(size 1.016 1.016)
+						(thickness 0.254)
 					)
 				)
 			)
@@ -7784,16 +6770,17 @@
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(face "Consolas")
+						(size 1.016 1.016)
+						(thickness 0.254)
 					)
 				)
 			)
 			(symbol "PIC16F877_1_0"
-				(pin no_connect line
-					(at -2.54 -71.12 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
+				(pin passive line
+					(at 7.62 -107.95 90)
+					(length 5.08)
+					(name "NC12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7808,11 +6795,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -2.54 -73.66 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
+				(pin passive line
+					(at 13.97 -107.95 90)
+					(length 5.08)
+					(name "NC13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7827,11 +6813,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -2.54 -76.2 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
+				(pin passive line
+					(at 22.86 -107.95 90)
+					(length 5.08)
+					(name "NC33"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7846,11 +6831,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -2.54 -78.74 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
+				(pin passive line
+					(at 29.21 -107.95 90)
+					(length 5.08)
+					(name "NC34"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8365,7 +7349,7 @@
 					)
 				)
 				(pin input line
-					(at -5.08 -11.43 0)
+					(at -5.08 -10.16 0)
 					(length 5.08)
 					(name "OSC1/CLKI"
 						(effects
@@ -8383,7 +7367,7 @@
 					)
 				)
 				(pin output line
-					(at -5.08 -19.05 0)
+					(at -5.08 -20.32 0)
 					(length 5.08)
 					(name "OSC2/CLKO"
 						(effects
@@ -9010,24 +7994,6 @@
 		(uuid "084fd4ad-94de-4430-9476-f23267471ec3")
 	)
 	(junction
-		(at 31.75 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ac5c506-c366-4b30-a958-3e9391878057")
-	)
-	(junction
-		(at 68.58 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1060428c-3ec4-46dd-b270-1cf93c90d3ba")
-	)
-	(junction
-		(at 35.56 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "12603a14-3757-4dea-bacd-b2ea43819866")
-	)
-	(junction
 		(at 175.26 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9074,12 +8040,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6259f612-c285-4b08-b5ae-ecca0ff9a761")
-	)
-	(junction
-		(at 24.13 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6340ef4e-31ff-433f-80f8-f4c15d411b73")
 	)
 	(junction
 		(at 203.2 49.53)
@@ -9178,7 +8138,7 @@
 		(uuid "b7c22072-a4d7-4ef1-b22e-1f7f834bfd1f")
 	)
 	(junction
-		(at 50.8 44.45)
+		(at 50.8 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7f9c9a8-8fe6-4abe-b595-807836f73331")
@@ -9190,22 +8150,10 @@
 		(uuid "bdced263-7508-459b-9eb6-818a334bb923")
 	)
 	(junction
-		(at 49.53 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c317a9e8-6d84-44e5-af8f-0c41fc58adda")
-	)
-	(junction
 		(at 39.37 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9fbe3b2-6089-4d67-b2a6-dce665a9d4f7")
-	)
-	(junction
-		(at 121.92 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d3f3b0bc-6d91-478c-a235-9e9cd878e81d")
 	)
 	(junction
 		(at 167.64 72.39)
@@ -9214,13 +8162,7 @@
 		(uuid "f9c3cdef-1c0f-4d1d-983f-b42a74ccdb95")
 	)
 	(junction
-		(at 129.54 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd131692-e27c-4ecd-a7d5-0e96a97d1c62")
-	)
-	(junction
-		(at 50.8 36.83)
+		(at 50.8 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd52094b-80ef-4a43-b7df-e25c07ff7e40")
@@ -9240,16 +8182,6 @@
 			(type default)
 		)
 		(uuid "029d1486-fffd-42b5-b721-4a0cd7ffba5f")
-	)
-	(wire
-		(pts
-			(xy 34.29 85.09) (xy 35.56 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0457b18f-eaae-4fad-9b24-8a35fe0c528d")
 	)
 	(wire
 		(pts
@@ -9353,7 +8285,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 36.83) (xy 50.8 36.83)
+			(xy 49.53 35.56) (xy 50.8 35.56)
 		)
 		(stroke
 			(width 0)
@@ -9413,7 +8345,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 36.83) (xy 62.23 36.83)
+			(xy 50.8 35.56) (xy 62.23 35.56)
 		)
 		(stroke
 			(width 0)
@@ -9440,26 +8372,6 @@
 			(type default)
 		)
 		(uuid "2dd03e07-3c71-4099-a8e4-cee3a8252e8c")
-	)
-	(wire
-		(pts
-			(xy 68.58 154.94) (xy 68.58 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ee18e85-075d-4d42-a2cd-76cc5bb2ccc1")
-	)
-	(wire
-		(pts
-			(xy 129.54 86.36) (xy 130.81 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fc3312d-dbd3-4514-ac9c-5a8c67f39346")
 	)
 	(wire
 		(pts
@@ -9520,16 +8432,6 @@
 			(type default)
 		)
 		(uuid "3d4fff5a-29c7-4c4d-977a-392e985d6032")
-	)
-	(wire
-		(pts
-			(xy 130.81 82.55) (xy 121.92 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3db7dc08-1117-4136-9f85-d68751dd2c2a")
 	)
 	(wire
 		(pts
@@ -9610,16 +8512,6 @@
 			(type default)
 		)
 		(uuid "4f682db1-7312-467a-9db5-4f8aaf2abe4b")
-	)
-	(wire
-		(pts
-			(xy 68.58 147.955) (xy 68.58 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fef8c0a-46a5-423b-8053-1ee83ebc66ed")
 	)
 	(wire
 		(pts
@@ -9713,16 +8605,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 81.28) (xy 129.54 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7571d148-2783-4c2c-bfc8-67c225738c1e")
-	)
-	(wire
-		(pts
 			(xy 177.8 41.91) (xy 186.69 41.91)
 		)
 		(stroke
@@ -9790,16 +8672,6 @@
 			(type default)
 		)
 		(uuid "841e4438-02ef-4fec-9c8c-0d9c2629552b")
-	)
-	(wire
-		(pts
-			(xy 49.53 148.59) (xy 49.53 149.86)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "8afeedee-7660-44af-b340-269b687e502b")
 	)
 	(wire
 		(pts
@@ -9883,16 +8755,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 153.67) (xy 69.85 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f195c44-24f4-4ab4-bd0f-94b8c004b943")
-	)
-	(wire
-		(pts
 			(xy 185.42 19.05) (xy 186.69 19.05)
 		)
 		(stroke
@@ -9923,16 +8785,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 148.59) (xy 24.13 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a576c187-05b4-4554-b8cc-4fb86d3f432e")
-	)
-	(wire
-		(pts
 			(xy 185.42 19.05) (xy 185.42 76.2)
 		)
 		(stroke
@@ -9950,16 +8802,6 @@
 			(type default)
 		)
 		(uuid "a5eba1fb-74c2-4b37-9d4a-d3a5aac7b11a")
-	)
-	(wire
-		(pts
-			(xy 67.31 151.13) (xy 68.58 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a70a3c87-08fa-471b-a3d4-7039b1e84e86")
 	)
 	(wire
 		(pts
@@ -10003,16 +8845,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 148.59) (xy 24.13 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aba74efe-5b0e-4616-9504-a3591017aa02")
-	)
-	(wire
-		(pts
 			(xy 60.96 110.49) (xy 62.23 110.49)
 		)
 		(stroke
@@ -10020,6 +8852,16 @@
 			(type default)
 		)
 		(uuid "acd1e79d-0d2a-4630-b065-282bda4a653c")
+	)
+	(wire
+		(pts
+			(xy 50.8 35.56) (xy 50.8 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0980b32-1f36-42fb-a3f6-bf5b84f315ea")
 	)
 	(wire
 		(pts
@@ -10123,16 +8965,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 148.59) (xy 31.75 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c01ff092-ebc5-421f-b158-b2f25a5fb40e")
-	)
-	(wire
-		(pts
 			(xy 166.37 34.29) (xy 180.34 34.29)
 		)
 		(stroke
@@ -10143,7 +8975,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 44.45) (xy 50.8 44.45)
+			(xy 49.53 45.72) (xy 50.8 45.72)
 		)
 		(stroke
 			(width 0)
@@ -10213,36 +9045,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 148.59) (xy 24.13 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdae1eba-4712-4944-9e20-6f52ccb2f271")
-	)
-	(wire
-		(pts
-			(xy 113.03 86.36) (xy 129.54 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdfd6804-ecaf-4f5c-b5e5-32b9c78e1886")
-	)
-	(wire
-		(pts
-			(xy 49.53 148.59) (xy 69.85 148.59)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "cf1e16cb-59b5-4c88-9f2a-d94b884582bd")
-	)
-	(wire
-		(pts
 			(xy 182.88 76.2) (xy 182.88 26.67)
 		)
 		(stroke
@@ -10250,6 +9052,16 @@
 			(type default)
 		)
 		(uuid "d036a965-0101-4d6f-8d4f-99df4ba95687")
+	)
+	(wire
+		(pts
+			(xy 50.8 45.72) (xy 50.8 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1cb067f-414b-4dda-96fd-2dd9dad3689a")
 	)
 	(wire
 		(pts
@@ -10263,16 +9075,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 147.32) (xy 49.53 148.59)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "d2e44003-dfa7-4834-a18d-01ce7abda37a")
-	)
-	(wire
-		(pts
 			(xy 201.93 41.91) (xy 203.2 41.91)
 		)
 		(stroke
@@ -10280,26 +9082,6 @@
 			(type default)
 		)
 		(uuid "d3b28f56-8ea4-459b-acea-d63c5acca845")
-	)
-	(wire
-		(pts
-			(xy 68.58 151.13) (xy 69.85 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d47e306b-27dc-42f2-8d1a-ce51c717aba9")
-	)
-	(wire
-		(pts
-			(xy 121.92 81.28) (xy 121.92 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d838a5eb-2733-43f6-941d-dc35509bf76c")
 	)
 	(wire
 		(pts
@@ -10343,16 +9125,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 82.55) (xy 113.03 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e45831db-cfd0-4baf-a7e7-851b2eb89a8e")
-	)
-	(wire
-		(pts
 			(xy 203.2 49.53) (xy 203.2 41.91)
 		)
 		(stroke
@@ -10363,17 +9135,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 148.59) (xy 36.195 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8daded0-2eeb-4c37-b377-ede1b8e37522")
-	)
-	(wire
-		(pts
-			(xy 50.8 44.45) (xy 62.23 44.45)
+			(xy 50.8 45.72) (xy 62.23 45.72)
 		)
 		(stroke
 			(width 0)
@@ -10443,16 +9205,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.815 148.59) (xy 49.53 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdbf1ad2-639b-4680-aaef-4dfa1d9d3c42")
-	)
-	(wire
-		(pts
 			(xy 241.3 101.6) (xy 238.76 101.6)
 		)
 		(stroke
@@ -10461,32 +9213,25 @@
 		)
 		(uuid "ffc6d14c-f3bf-4137-b20d-90a1f8d52fdb")
 	)
-	(global_label "AN3"
-		(shape input)
-		(at 113.03 40.64 0)
-		(fields_autoplaced yes)
+	(label "SDA_3V3"
+		(at 251.46 104.14 0)
 		(effects
 			(font
-				(face "Consolas")
 				(size 1.016 1.016)
-				(color 0 72 0 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "01cbe2a0-f06d-4b34-8dde-e67827d89f83")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.5836 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify left)
+		(uuid "2f83092e-53df-4ed5-8b17-ac1a418d97a2")
+	)
+	(label "SCL_3V3"
+		(at 251.46 101.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
 			)
+			(justify left bottom)
 		)
+		(uuid "abbc4bdd-a3a4-4d12-957c-ccc060ad9afe")
 	)
 	(global_label "RD6"
 		(shape output)
@@ -10511,6 +9256,32 @@
 					(size 1.016 1.016)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "~{UBT}"
+		(shape input)
+		(at 113.03 36.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "082ecd50-4789-4619-b243-8bca692e38e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.5836 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -10566,35 +9337,9 @@
 			)
 		)
 	)
-	(global_label "ONE_WIRE"
-		(shape bidirectional)
-		(at 67.31 151.13 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-			)
-			(justify right)
-		)
-		(uuid "12eb92b3-2237-4fe0-88fb-55724a6561fd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.9615 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "AN1"
 		(shape input)
-		(at 113.03 33.02 0)
+		(at 113.03 29.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10606,7 +9351,7 @@
 		)
 		(uuid "14eb96f5-25f7-4671-9580-a361caf89ec4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.5836 33.02 0)
+			(at 117.5836 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,36 +9598,9 @@
 			)
 		)
 	)
-	(global_label "LIGHT"
-		(shape input)
-		(at 62.23 93.98 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-				(color 0 72 0 1)
-			)
-			(justify right)
-		)
-		(uuid "3c3359cb-86cc-411a-9ee5-5e15f7ba8b4f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.1141 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "T1CKI"
 		(shape output)
-		(at 194.31 138.43 0)
+		(at 194.31 140.97 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10893,7 +9611,7 @@
 		)
 		(uuid "3fb02ec7-afc9-4b49-a9c3-a0feba3b57ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.4259 138.43 0)
+			(at 200.4259 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10934,7 +9652,7 @@
 	)
 	(global_label "AN0"
 		(shape input)
-		(at 113.03 29.21 0)
+		(at 113.03 33.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10946,34 +9664,7 @@
 		)
 		(uuid "4563634f-6e98-4a6b-baa6-b6c1c03704e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.5836 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AN2"
-		(shape input)
-		(at 113.03 36.83 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-				(color 0 72 0 1)
-			)
-			(justify left)
-		)
-		(uuid "4765a987-80ba-40f5-9cce-e47a6306a0db")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.5836 36.83 0)
+			(at 117.5836 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10988,7 +9679,7 @@
 	)
 	(global_label "INT2"
 		(shape input)
-		(at 113.03 67.31 0)
+		(at 113.03 74.93 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10999,7 +9690,7 @@
 		)
 		(uuid "4a22bd58-361c-43ea-8838-9dd207adf89f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.3648 67.31 0)
+			(at 118.3648 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11035,6 +9726,32 @@
 					(size 1.016 1.016)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "INT2"
+		(shape input)
+		(at 96.52 133.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "4f9c56b8-5a97-484e-b259-f6dee9cd58c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.52 138.6848 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -11130,33 +9847,6 @@
 		(uuid "5bd68458-7caf-48ca-9345-95e0a4a9e9ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 199.6448 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AN4"
-		(shape input)
-		(at 113.03 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-				(color 0 72 0 1)
-			)
-			(justify left)
-		)
-		(uuid "654e7e22-0888-449f-9a7a-00e3a2e74ce7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.5836 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11351,9 +10041,36 @@
 			)
 		)
 	)
+	(global_label "AN3"
+		(shape input)
+		(at 62.23 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+				(color 0 72 0 1)
+			)
+			(justify right)
+		)
+		(uuid "8a265a2f-94cf-4af1-8cd0-1008ec4571f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.6764 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "T0CKI"
 		(shape output)
-		(at 194.31 140.97 0)
+		(at 194.31 138.43 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11364,7 +10081,7 @@
 		)
 		(uuid "8b5a8a58-ab93-4cbf-ad3e-b86300da179b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.4259 140.97 0)
+			(at 200.4259 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11391,33 +10108,6 @@
 		(uuid "8cb358bf-a510-42ee-be1f-6768c0167fdf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 57.6764 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LIGHT"
-		(shape output)
-		(at 22.86 148.59 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-				(color 0 72 0 1)
-			)
-			(justify right)
-		)
-		(uuid "8f133320-cf91-4d22-93fd-66145eadf5a9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 16.7441 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11534,6 +10224,32 @@
 			)
 		)
 	)
+	(global_label "~{UBT}"
+		(shape output)
+		(at 44.45 83.82 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a9ea1ec6-96e4-4ad2-8ccd-c3ed474cbc5c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 79.2664 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "RD0"
 		(shape input)
 		(at 166.37 72.39 180)
@@ -11614,7 +10330,7 @@
 	)
 	(global_label "~{CS}"
 		(shape output)
-		(at 113.03 74.93 0)
+		(at 113.03 67.31 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11625,7 +10341,7 @@
 		)
 		(uuid "d3e77767-9b22-4772-ba34-447c4cc568d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.8024 74.93 0)
+			(at 116.8024 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11635,6 +10351,33 @@
 					(size 1.016 1.016)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "AN4"
+		(shape input)
+		(at 62.23 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+				(color 0 72 0 1)
+			)
+			(justify right)
+		)
+		(uuid "d662cfc4-a23e-4890-808c-5b3910473b94")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.6764 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -11664,9 +10407,35 @@
 			)
 		)
 	)
+	(global_label "T0CKI"
+		(shape input)
+		(at 90.17 133.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "dd13a24d-225d-4526-a612-fc746cdae666")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.17 139.4659 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "AN5"
 		(shape input)
-		(at 62.23 86.36 180)
+		(at 62.23 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11678,7 +10447,7 @@
 		)
 		(uuid "dd28524c-57a6-471c-aec5-725adebc9011")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.6764 86.36 0)
+			(at 57.6764 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11847,6 +10616,33 @@
 			)
 		)
 	)
+	(global_label "AN2"
+		(shape input)
+		(at 113.03 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+				(color 0 72 0 1)
+			)
+			(justify left)
+		)
+		(uuid "ee0b0afa-09a5-433e-8ddb-9ac04934440a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.5836 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "AN0"
 		(shape output)
 		(at 160.02 133.35 180)
@@ -11899,34 +10695,8 @@
 			)
 		)
 	)
-	(global_label "ONE_WIRE"
+	(hierarchical_label "~{PGM_INT}"
 		(shape bidirectional)
-		(at 62.23 90.17 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-			)
-			(justify right)
-		)
-		(uuid "f10cb705-a64b-4329-9d31-734ddca4672d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 52.8815 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-	)
-	(hierarchical_label "~{PGM_UBT}"
-		(shape input)
 		(at 113.03 71.12 0)
 		(effects
 			(font
@@ -11961,6 +10731,19 @@
 		)
 		(uuid "317bfa8f-b5ef-4db8-8966-dc3249b10172")
 	)
+	(hierarchical_label "VDC_DIV"
+		(shape input)
+		(at 113.03 40.64 0)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+				(color 0 72 0 1)
+			)
+			(justify left)
+		)
+		(uuid "3e2a4bf1-bdb3-4efb-badc-7a05f8df9974")
+	)
 	(hierarchical_label "MCU_TXD"
 		(shape output)
 		(at 113.03 124.46 0)
@@ -11974,8 +10757,8 @@
 		(uuid "41733c5d-4dd6-4864-abf5-f9d857de36a5")
 	)
 	(hierarchical_label "PGC_SCL"
-		(shape input)
-		(at 130.81 82.55 0)
+		(shape bidirectional)
+		(at 113.03 82.55 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -12011,7 +10794,7 @@
 	)
 	(hierarchical_label "PGD_SDA"
 		(shape bidirectional)
-		(at 130.81 86.36 0)
+		(at 113.03 86.36 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -12057,20 +10840,8 @@
 		)
 		(uuid "98628f60-7155-41b8-ad55-ccf886dea635")
 	)
-	(hierarchical_label "~{PGM_UBT}"
-		(shape input)
-		(at 44.45 83.82 90)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "9c40a479-cb6f-4d12-8c35-831fb856e94d")
-	)
 	(hierarchical_label "PGC_SCL"
-		(shape input)
+		(shape bidirectional)
 		(at 194.31 100.33 0)
 		(effects
 			(font
@@ -12094,7 +10865,7 @@
 		(uuid "a309962e-9211-4a3e-85ce-003708d00630")
 	)
 	(hierarchical_label "PGC_SCL"
-		(shape input)
+		(shape bidirectional)
 		(at 217.805 101.6 180)
 		(effects
 			(font
@@ -12119,8 +10890,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.835 158.115 0)
-		(mirror y)
+		(at 81.28 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12128,9 +10898,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "01baf827-0499-44fb-9db5-0b43a9d3a106")
-		(property "Reference" "#PWR0438"
-			(at 76.835 164.465 0)
+		(uuid "03b222fa-f86f-46ac-bc98-b055ede16193")
+		(property "Reference" "#PWR0431"
+			(at 81.28 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12143,7 +10913,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.835 161.925 0)
+			(at 81.28 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12154,7 +10924,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.835 158.115 0)
+			(at 81.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12166,7 +10936,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.835 158.115 0)
+			(at 81.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12178,7 +10948,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.835 158.115 0)
+			(at 81.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12190,12 +10960,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a8f581ae-a872-4b38-9ac7-627f15e04020")
+			(uuid "854ecdee-5472-4b2b-9ada-cdb1a94f2385")
 		)
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0438")
+					(reference "#PWR0431")
 					(unit 1)
 				)
 			)
@@ -12214,7 +10984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04849696-722b-4a5b-8237-423e7970515e")
-		(property "Reference" "C407"
+		(property "Reference" "C405"
 			(at 55.245 114.935 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12310,7 +11080,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "C407")
+					(reference "C405")
 					(unit 1)
 				)
 			)
@@ -12327,7 +11097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06f1acbf-821c-4b1f-8694-62ad842f69d5")
-		(property "Reference" "#PWR0431"
+		(property "Reference" "#PWR0425"
 			(at 219.075 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -12393,7 +11163,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0431")
+					(reference "#PWR0425")
 					(unit 1)
 				)
 			)
@@ -12617,120 +11387,6 @@
 		)
 	)
 	(symbol
-		(lib_name "CERCAP_3")
-		(lib_id "SAMPI:CERCAP")
-		(at 46.99 154.94 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e62702a-44b5-4ca8-8f63-85ef2d2de558")
-		(property "Reference" "C404"
-			(at 51.435 152.4 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10uF"
-			(at 51.435 154.9401 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "SAMPI:CAP0603"
-			(at 46.99 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "CAP CER 10UF 6.3V X5R 0603"
-			(at 34.29 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MFT" "Samsung"
-			(at 46.99 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(property "MNP" "CL10A106MQ8NNNC"
-			(at 46.99 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4117c4c2-0c8c-44f7-8ff6-9512c94d6712")
-		)
-		(pin "1"
-			(uuid "112500c3-6fc0-4902-b86e-55cde5ba94c1")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "C404")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "RES_5")
 		(lib_id "SAMPI:RES")
 		(at 199.39 69.85 0)
@@ -12743,7 +11399,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15c83d2c-148f-4056-a968-d08c1e837d5a")
-		(property "Reference" "R412"
+		(property "Reference" "R409"
 			(at 200.025 70.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12839,7 +11495,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R412")
+					(reference "R409")
 					(unit 1)
 				)
 			)
@@ -12856,7 +11512,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a39335e-5173-4c79-bde3-98c5a12b4514")
-		(property "Reference" "Q403"
+		(property "Reference" "Q401"
 			(at 225.425 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12959,7 +11615,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "Q403")
+					(reference "Q401")
 					(unit 1)
 				)
 			)
@@ -12978,7 +11634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20c5e3e2-6a0f-4138-b43f-ff2fab3f63c7")
-		(property "Reference" "R416"
+		(property "Reference" "R413"
 			(at 242.57 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13074,7 +11730,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R416")
+					(reference "R413")
 					(unit 1)
 				)
 			)
@@ -13091,7 +11747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "211058c5-85f8-4670-874e-a2996300b64a")
-		(property "Reference" "#PWR0409"
+		(property "Reference" "#PWR0408"
 			(at 52.07 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13158,7 +11814,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0409")
+					(reference "#PWR0408")
 					(unit 1)
 				)
 			)
@@ -13176,7 +11832,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "231a200e-810a-4931-bcd1-c099394e3582")
-		(property "Reference" "#PWR0420"
+		(property "Reference" "#PWR0416"
 			(at 163.83 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13243,7 +11899,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0420")
+					(reference "#PWR0416")
 					(unit 1)
 				)
 			)
@@ -13261,7 +11917,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "249e354f-ccdf-4093-9466-58b2afcf5239")
-		(property "Reference" "R413"
+		(property "Reference" "R410"
 			(at 217.805 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13357,7 +12013,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R413")
+					(reference "R410")
 					(unit 1)
 				)
 			)
@@ -13366,7 +12022,7 @@
 	(symbol
 		(lib_name "CERCAP_7")
 		(lib_id "SAMPI:CERCAP")
-		(at 46.99 39.37 180)
+		(at 46.99 38.1 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13375,8 +12031,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "278a7f91-7a45-497c-a373-af1cccc1adc7")
-		(property "Reference" "C403"
-			(at 45.72 32.385 0)
+		(property "Reference" "C402"
+			(at 45.72 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13388,7 +12044,7 @@
 			)
 		)
 		(property "Value" "22pF"
-			(at 45.72 34.29 0)
+			(at 45.72 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13399,7 +12055,7 @@
 			)
 		)
 		(property "Footprint" "SAMPI:CAP0603"
-			(at 46.99 39.37 0)
+			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13411,7 +12067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 39.37 0)
+			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13423,7 +12079,7 @@
 			)
 		)
 		(property "Description" "CAP CER 22PF 50V C0G/NP0 0603"
-			(at 46.99 52.07 0)
+			(at 46.99 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13435,7 +12091,7 @@
 			)
 		)
 		(property "MFT" "Walsin"
-			(at 46.99 39.37 0)
+			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13448,7 +12104,7 @@
 			)
 		)
 		(property "MNP" "0603N220J500CT"
-			(at 46.99 39.37 0)
+			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13469,7 +12125,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "C403")
+					(reference "C402")
 					(unit 1)
 				)
 			)
@@ -13477,7 +12133,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 44.45 270)
+		(at 41.91 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13487,7 +12143,7 @@
 		(dnp no)
 		(uuid "29bf254c-a794-4d2d-be28-72dc859adc52")
 		(property "Reference" "#PWR0405"
-			(at 35.56 44.45 0)
+			(at 35.56 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13500,7 +12156,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.735 44.45 90)
+			(at 38.735 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13512,7 +12168,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 44.45 0)
+			(at 41.91 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13524,7 +12180,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 44.45 0)
+			(at 41.91 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13536,7 +12192,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 44.45 0)
+			(at 41.91 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13572,7 +12228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a30ce4d-9cb4-44aa-b07d-748095460267")
-		(property "Reference" "#PWR0421"
+		(property "Reference" "#PWR0417"
 			(at 163.83 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -13643,7 +12299,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0421")
+					(reference "#PWR0417")
 					(unit 1)
 				)
 			)
@@ -13660,7 +12316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31699b52-b982-44fb-b886-b220bef035b3")
-		(property "Reference" "#PWR0437"
+		(property "Reference" "#PWR0414"
 			(at 153.67 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13727,7 +12383,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0437")
+					(reference "#PWR0414")
 					(unit 1)
 				)
 			)
@@ -13745,7 +12401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35e7508d-346a-4536-a7f3-0bed3e070868")
-		(property "Reference" "#PWR0410"
+		(property "Reference" "#PWR0406"
 			(at 44.45 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13811,90 +12467,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0410")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SAMPI:TESTPOINT")
-		(at 121.92 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "36278ae5-a0c2-4498-9f8a-b257a61350ea")
-		(property "Reference" "TP402"
-			(at 121.92 74.295 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "PGC/B6"
-			(at 121.92 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "SAMPI:TP1MM"
-			(at 121.92 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba5cd23a-a1c4-445a-b587-8b3c0fe058fa")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "TP402")
+					(reference "#PWR0406")
 					(unit 1)
 				)
 			)
@@ -13913,7 +12486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36eda04c-33e2-45eb-9106-01c6735c7e36")
-		(property "Reference" "R405"
+		(property "Reference" "R402"
 			(at 200.025 17.145 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14009,7 +12582,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R405")
+					(reference "R402")
 					(unit 1)
 				)
 			)
@@ -14028,7 +12601,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38c72ae8-6a67-4cdf-871c-3610420902bf")
-		(property "Reference" "R409"
+		(property "Reference" "R406"
 			(at 200.025 47.625 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14124,7 +12697,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R409")
+					(reference "R406")
 					(unit 1)
 				)
 			)
@@ -14143,7 +12716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a1a0ca6-a919-4434-b199-8862a747952c")
-		(property "Reference" "R415"
+		(property "Reference" "R412"
 			(at 242.57 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14239,91 +12812,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R415")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 68.58 140.335 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3d13ee15-4d4d-441f-8d10-04503bbc4b7c")
-		(property "Reference" "#PWR0417"
-			(at 68.58 144.145 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "+VDDTG"
-			(at 68.58 136.525 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 140.335 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 140.335 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 68.58 140.335 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2ceb6f4d-7ba0-48c4-bf3d-3d24af4a3678")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0417")
+					(reference "R412")
 					(unit 1)
 				)
 			)
@@ -14452,7 +12941,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43301c89-e8e0-454b-8ac4-4e7f5799e730")
-		(property "Reference" "#PWR0435"
+		(property "Reference" "#PWR0429"
 			(at 264.16 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -14519,7 +13008,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0435")
+					(reference "#PWR0429")
 					(unit 1)
 				)
 			)
@@ -14537,7 +13026,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4946730c-3539-4028-ade2-191386b65d12")
-		(property "Reference" "#PWR0406"
+		(property "Reference" "#PWR0402"
 			(at 39.37 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -14603,7 +13092,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0406")
+					(reference "#PWR0402")
 					(unit 1)
 				)
 			)
@@ -14622,7 +13111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a3e2ff4-7b4d-47fe-a981-09215c1ed6e3")
-		(property "Reference" "#PWR0436"
+		(property "Reference" "#PWR0413"
 			(at 163.83 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -14693,7 +13182,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0436")
+					(reference "#PWR0413")
 					(unit 1)
 				)
 			)
@@ -14711,7 +13200,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c131e00-a0ae-46c3-8126-9aff7d81cced")
-		(property "Reference" "Q404"
+		(property "Reference" "Q402"
 			(at 225.425 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14814,7 +13303,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "Q404")
+					(reference "Q402")
 					(unit 1)
 				)
 			)
@@ -14833,7 +13322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dbdc2a6-6305-4a00-ab90-b8bb947dc468")
-		(property "Reference" "Q402"
+		(property "Reference" "Q404"
 			(at 234.315 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14936,7 +13425,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "Q402")
+					(reference "Q404")
 					(unit 1)
 				)
 			)
@@ -14954,7 +13443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f661aa3-67c2-4e48-9fea-78611b822353")
-		(property "Reference" "#PWR0424"
+		(property "Reference" "#PWR0420"
 			(at 163.83 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -15025,7 +13514,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0424")
+					(reference "#PWR0420")
 					(unit 1)
 				)
 			)
@@ -15042,7 +13531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fcdb25d-55da-4da9-a00b-7ac09de497a2")
-		(property "Reference" "#PWR0427"
+		(property "Reference" "#PWR0421"
 			(at 190.5 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -15108,91 +13597,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0427")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 49.53 157.48 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5201b093-c000-4ce8-9737-08ff1ea8e659")
-		(property "Reference" "#PWR0413"
-			(at 49.53 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 49.53 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe9e7592-caf5-4898-aecc-881997079753")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0413")
+					(reference "#PWR0421")
 					(unit 1)
 				)
 			)
@@ -15210,7 +13615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "538ad2ca-1f0a-4bd1-9825-f850319cc005")
-		(property "Reference" "R414"
+		(property "Reference" "R411"
 			(at 217.805 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15306,7 +13711,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R414")
+					(reference "R411")
 					(unit 1)
 				)
 			)
@@ -15324,7 +13729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b8d9e81-952e-4767-863b-607a0b0fa77c")
-		(property "Reference" "#PWR0407"
+		(property "Reference" "#PWR0403"
 			(at 39.37 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -15390,7 +13795,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0407")
+					(reference "#PWR0403")
 					(unit 1)
 				)
 			)
@@ -15407,7 +13812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b973881-e267-486a-896f-9b403537728e")
-		(property "Reference" "#PWR0433"
+		(property "Reference" "#PWR0427"
 			(at 241.3 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -15474,7 +13879,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0433")
+					(reference "#PWR0427")
 					(unit 1)
 				)
 			)
@@ -15492,7 +13897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ccd914e-31bd-4885-a1f1-775611ad47b7")
-		(property "Reference" "R403"
+		(property "Reference" "R401"
 			(at 34.29 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15588,7 +13993,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R403")
+					(reference "R401")
 					(unit 1)
 				)
 			)
@@ -15605,7 +14010,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d37ca05-d0aa-466d-97fe-2abfb117153f")
-		(property "Reference" "#PWR0408"
+		(property "Reference" "#PWR0407"
 			(at 40.64 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15672,7 +14077,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0408")
+					(reference "#PWR0407")
 					(unit 1)
 				)
 			)
@@ -15691,7 +14096,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e99f778-acb5-4b53-b474-398ae7305928")
-		(property "Reference" "R411"
+		(property "Reference" "R408"
 			(at 200.025 62.865 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15787,7 +14192,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R411")
+					(reference "R408")
 					(unit 1)
 				)
 			)
@@ -15906,125 +14311,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SAMPI:DS18B20")
-		(at 74.93 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "62a27953-49b0-43a6-b2cb-82b19b61231c")
-		(property "Reference" "J403"
-			(at 80.01 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(thickness 0.127)
-					(bold yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "For DS18B20"
-			(at 80.01 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SAMPI:JST-XH2.54-3P-SMD-RA"
-			(at 74.93 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "Temperature Sensor Digital -55°C ~ 125°C 9 b, 10 b, 11 b, 12 b TO-92"
-			(at 74.93 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MNP" "FT18B20"
-			(at 74.93 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MFT" "NYFEA"
-			(at 74.93 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "e00776f2-ce40-4f64-be19-3cb5609dff8e")
-		)
-		(pin "2"
-			(uuid "d00d4192-43da-433e-9c9b-e4837a9749c3")
-		)
-		(pin "1"
-			(uuid "ce5b5aef-0796-4fe9-b0ec-9cf2ff1090c0")
-		)
-		(pin "0"
-			(uuid "3bcb953d-6243-4d5a-bae0-0f9db722fc0e")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "J403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "LED_1")
 		(lib_id "Triet_KiCAD_Sym:LED")
 		(at 190.5 19.05 0)
@@ -16131,90 +14417,6 @@
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
 					(reference "D401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 68.58 154.94 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "72f0f935-f20c-4d32-ade5-64e3dc562bb1")
-		(property "Reference" "#PWR0418"
-			(at 68.58 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 68.58 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44fab6b4-e318-4c3f-8d27-1c1e59332c13")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0418")
 					(unit 1)
 				)
 			)
@@ -16345,7 +14547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b2a3b4e-fda9-41e7-abe3-b06edefe97fd")
-		(property "Reference" "R406"
+		(property "Reference" "R403"
 			(at 200.025 24.765 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16441,7 +14643,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R406")
+					(reference "R403")
 					(unit 1)
 				)
 			)
@@ -16458,7 +14660,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cf51118-6b42-4d25-b864-86aae72de6c4")
-		(property "Reference" "#PWR0432"
+		(property "Reference" "#PWR0426"
 			(at 241.3 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16525,312 +14727,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0432")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SAMPI:CDS")
-		(at 40.005 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7f1d4b4d-3e71-417b-9b93-9af9c25b7760")
-		(property "Reference" "R402"
-			(at 40.005 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 40.005 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "SAMPI:CDS-5MM"
-			(at 40.005 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.005 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "CDS PHOTORESISTOR 16-33KOHM"
-			(at 40.005 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MNP" "PDV-P8103"
-			(at 40.005 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "NFT" "Advanced Photonix"
-			(at 40.005 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "840963a2-0696-47e1-a3bd-b67eef29b330")
-		)
-		(pin "2"
-			(uuid "aab6f7bf-951e-430f-a583-67b9229c0c1e")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 49.53 139.7 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "80b76ecf-cc43-4e34-b130-4ca150279872")
-		(property "Reference" "#PWR0412"
-			(at 49.53 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "+VDDTG"
-			(at 49.53 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 49.53 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6534fec-7ac2-461b-8f74-ab414ceb3601")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0412")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "CERCAP_1")
-		(lib_id "SAMPI:CERCAP")
-		(at 26.67 152.4 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "825b09f8-99ae-4ec1-b4c6-8914789f59f3")
-		(property "Reference" "C401"
-			(at 27.94 152.4 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 27.94 154.94 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "SAMPI:CAP0603"
-			(at 26.67 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
-			(at 39.37 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MFT" "Samsung"
-			(at 26.67 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(property "MNP" "CL10B104KB8NNNC"
-			(at 26.67 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "60f6321f-68a0-4f20-a3a5-37724e3fbea6")
-		)
-		(pin "2"
-			(uuid "3f7b7d13-77d0-4ee9-9ef2-7a3cea5126e2")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "C401")
+					(reference "#PWR0426")
 					(unit 1)
 				)
 			)
@@ -16969,7 +14866,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86576cb4-30af-4b07-8120-b84a58112881")
-		(property "Reference" "C406"
+		(property "Reference" "C404"
 			(at 47.625 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17065,7 +14962,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "C406")
+					(reference "C404")
 					(unit 1)
 				)
 			)
@@ -17204,7 +15101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "927db6a5-c0e8-4b0f-bfdd-e0c39fffa2b1")
-		(property "Reference" "#PWR0419"
+		(property "Reference" "#PWR0415"
 			(at 163.83 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -17270,7 +15167,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0419")
+					(reference "#PWR0415")
 					(unit 1)
 				)
 			)
@@ -17278,7 +15175,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 36.83 270)
+		(at 74.93 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17286,9 +15183,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9a28d88c-4717-44bc-aa17-12aeb167d3bc")
-		(property "Reference" "#PWR0404"
-			(at 35.56 36.83 0)
+		(uuid "93e1d82f-89fe-419c-aba0-509a2b45dd1a")
+		(property "Reference" "#PWR0430"
+			(at 74.93 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17301,7 +15198,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.735 36.83 90)
+			(at 74.93 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17309,11 +15206,10 @@
 					(face "Consolas")
 					(size 1.016 1.016)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 36.83 0)
+			(at 74.93 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17325,7 +15221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 36.83 0)
+			(at 74.93 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17337,7 +15233,91 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 36.83 0)
+			(at 74.93 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19f99013-7ff8-4055-a241-1cb789676c79")
+		)
+		(instances
+			(project "PIC16DevKit"
+				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
+					(reference "#PWR0430")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 41.91 35.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a28d88c-4717-44bc-aa17-12aeb167d3bc")
+		(property "Reference" "#PWR0404"
+			(at 35.56 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.27 1.27)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.735 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Consolas")
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 41.91 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17373,7 +15353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9dc715de-0329-407f-9bd8-10491e96af9b")
-		(property "Reference" "R408"
+		(property "Reference" "R405"
 			(at 200.025 40.005 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17469,7 +15449,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R408")
+					(reference "R405")
 					(unit 1)
 				)
 			)
@@ -17486,7 +15466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9dd0d485-d559-4561-84f9-ca316370b216")
-		(property "Reference" "#PWR0416"
+		(property "Reference" "#PWR0412"
 			(at 60.96 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -17552,7 +15532,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0416")
+					(reference "#PWR0412")
 					(unit 1)
 				)
 			)
@@ -17569,7 +15549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ea15251-565c-4e99-9f30-fc08723a5238")
-		(property "Reference" "#PWR0429"
+		(property "Reference" "#PWR0423"
 			(at 203.2 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -17635,7 +15615,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0429")
+					(reference "#PWR0423")
 					(unit 1)
 				)
 			)
@@ -17653,7 +15633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a331cfa7-00e3-4ca1-b8f0-d7756a066807")
-		(property "Reference" "Q401"
+		(property "Reference" "Q403"
 			(at 234.315 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17756,7 +15736,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "Q401")
+					(reference "Q403")
 					(unit 1)
 				)
 			)
@@ -17885,7 +15865,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9a2798d-11bb-4707-8782-cc32b5a01b58")
-		(property "Reference" "#PWR0434"
+		(property "Reference" "#PWR0428"
 			(at 259.08 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -17951,7 +15931,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0434")
+					(reference "#PWR0428")
 					(unit 1)
 				)
 			)
@@ -17970,7 +15950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac87993f-c5c0-4383-baf3-ad28a37eb447")
-		(property "Reference" "R407"
+		(property "Reference" "R404"
 			(at 200.025 32.385 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18066,7 +16046,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R407")
+					(reference "R404")
 					(unit 1)
 				)
 			)
@@ -18084,7 +16064,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b350e970-de48-4ec2-a8b3-b6c409f439dc")
-		(property "Reference" "#PWR0428"
+		(property "Reference" "#PWR0422"
 			(at 200.66 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -18151,7 +16131,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0428")
+					(reference "#PWR0422")
 					(unit 1)
 				)
 			)
@@ -18175,7 +16155,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.5 1.5)
+					(face "Consolas")
+					(size 1.27 1.27)
+					(thickness 0.127)
 					(bold yes)
 				)
 			)
@@ -18186,6 +16168,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Consolas")
 					(size 1.016 1.016)
 				)
 			)
@@ -18197,7 +16180,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Consolas")
+					(size 1.016 1.016)
 				)
 			)
 		)
@@ -18208,7 +16192,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Consolas")
+					(size 1.016 1.016)
 				)
 			)
 		)
@@ -18219,7 +16204,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Consolas")
+					(size 1.016 1.016)
 				)
 			)
 		)
@@ -18267,7 +16253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bad489aa-9fb1-4473-9061-b661a01c44a3")
-		(property "Reference" "#PWR0423"
+		(property "Reference" "#PWR0419"
 			(at 153.67 127 0)
 			(hide yes)
 			(show_name no)
@@ -18334,205 +16320,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0423")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 24.13 157.48 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c10bb1c3-a277-486e-8f2d-2be5d4154d79")
-		(property "Reference" "#PWR0401"
-			(at 24.13 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 24.13 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 24.13 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 24.13 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 24.13 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed4ec086-8f64-4cd2-b7da-9e3fa40b72d1")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "RES_13")
-		(lib_id "SAMPI:RES")
-		(at 52.07 142.24 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c528c537-343b-4cf6-a9a2-e81c85a5b699")
-		(property "Reference" "R404"
-			(at 50.8 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330R"
-			(at 50.8 144.78 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SAMPI:RES0603"
-			(at 51.816 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "RES 330R OHM 5% 1/10W 0603"
-			(at 52.07 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MFT" "Yageo"
-			(at 52.07 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(property "MNP" "RC0603JR-07330RL"
-			(at 52.07 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9a04c56b-e2c6-4c5f-9e3d-f99a3a182fe2")
-		)
-		(pin "1"
-			(uuid "d2b0257f-c281-425f-a0ec-34d778932f9b")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R404")
+					(reference "#PWR0419")
 					(unit 1)
 				)
 			)
@@ -18900,7 +16688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d712139e-f22f-4109-85cc-d9814ff6cc88")
-		(property "Reference" "R410"
+		(property "Reference" "R407"
 			(at 200.025 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18996,121 +16784,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R410")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "RES_14")
-		(lib_id "SAMPI:RES")
-		(at 34.29 152.4 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d76d8258-6bdd-4bc8-8f99-047f199a4267")
-		(property "Reference" "R401"
-			(at 33.02 152.4 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 33.02 154.94 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SAMPI:RES0603"
-			(at 34.036 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "RES 10K OHM 5% 1/10W 0603"
-			(at 34.29 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MFT" "Yageo"
-			(at 34.29 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(property "MNP" "RC0603JR-0710KL"
-			(at 34.29 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8c487644-957b-4870-9fef-df38baf11c85")
-		)
-		(pin "1"
-			(uuid "afc4240c-c0e4-4238-85ce-751cd6a1ef32")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R401")
+					(reference "R407")
 					(unit 1)
 				)
 			)
@@ -19128,7 +16802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7db7864-a549-4d23-b285-823fd5fa0e21")
-		(property "Reference" "#PWR0414"
+		(property "Reference" "#PWR0410"
 			(at 60.96 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -19195,121 +16869,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0414")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "RES_3")
-		(lib_id "SAMPI:RES")
-		(at 66.04 145.415 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "da0ba652-050c-423b-8995-8b4cdaa4c89a")
-		(property "Reference" "R417"
-			(at 73.66 142.875 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1K"
-			(at 73.025 145.415 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SAMPI:RES0603"
-			(at 66.294 145.415 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 145.415 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "RES 5.1K OHM 1% 1/10W 0603"
-			(at 66.04 133.985 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MFT" "Yageo"
-			(at 66.04 145.415 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(property "MNP" "RC0603FR-075K1L"
-			(at 66.04 145.415 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-					(thickness 0.254)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd33a00a-7639-4c26-aaee-8bfc75f98b05")
-		)
-		(pin "2"
-			(uuid "d30a4051-12cb-4364-b1c9-a1170d2807ba")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "R417")
+					(reference "#PWR0410")
 					(unit 1)
 				)
 			)
@@ -19554,7 +17114,7 @@
 	)
 	(symbol
 		(lib_id "SAMPI:CERCAP")
-		(at 44.45 46.99 0)
+		(at 44.45 48.26 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19564,8 +17124,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df9cc7c1-e02b-4bb1-9992-06070483d181")
-		(property "Reference" "C402"
-			(at 45.72 46.99 0)
+		(property "Reference" "C401"
+			(at 45.72 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19577,7 +17137,7 @@
 			)
 		)
 		(property "Value" "22pF"
-			(at 45.72 48.895 0)
+			(at 45.72 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19588,7 +17148,7 @@
 			)
 		)
 		(property "Footprint" "SAMPI:CAP0603"
-			(at 44.45 46.99 0)
+			(at 44.45 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19600,7 +17160,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 46.99 0)
+			(at 44.45 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19612,7 +17172,7 @@
 			)
 		)
 		(property "Description" "CAP CER 22PF 50V C0G/NP0 0603"
-			(at 44.45 59.69 0)
+			(at 44.45 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19624,7 +17184,7 @@
 			)
 		)
 		(property "MFT" "Walsin"
-			(at 44.45 46.99 0)
+			(at 44.45 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19637,7 +17197,7 @@
 			)
 		)
 		(property "MNP" "0603N220J500CT"
-			(at 44.45 46.99 0)
+			(at 44.45 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19658,7 +17218,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "C402")
+					(reference "C401")
 					(unit 1)
 				)
 			)
@@ -19676,7 +17236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e261a82f-4627-4915-b596-343fd2d4b123")
-		(property "Reference" "C405"
+		(property "Reference" "C403"
 			(at 48.26 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19770,173 +17330,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "C405")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SAMPI:TESTPOINT")
-		(at 129.54 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e385f84f-3f54-4259-8d4b-a3f7759fa812")
-		(property "Reference" "TP403"
-			(at 129.54 74.295 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "PGD/B7"
-			(at 129.54 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "SAMPI:TP1MM"
-			(at 129.54 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 129.54 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2df8f0c-1d4b-46ef-8df7-ef2e60b2aaf5")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "TP403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SAMPI:TESTPOINT")
-		(at 31.75 85.09 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e86adcb5-1194-49f9-82cf-231692bbcfe1")
-		(property "Reference" "TP401"
-			(at 27.305 84.455 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "PGM/B3"
-			(at 27.305 86.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "SAMPI:TP1MM"
-			(at 38.1 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 31.75 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "20f419c0-a2eb-4fb0-9623-f03df35f8ca2")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "TP401")
+					(reference "C403")
 					(unit 1)
 				)
 			)
@@ -20064,7 +17458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb4d8600-3bea-4324-b124-9a53aabed2fc")
-		(property "Reference" "#PWR0422"
+		(property "Reference" "#PWR0418"
 			(at 153.67 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20131,7 +17525,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0422")
+					(reference "#PWR0418")
 					(unit 1)
 				)
 			)
@@ -20149,7 +17543,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f518eb07-34c6-4062-8427-8a1b323890ba")
-		(property "Reference" "#PWR0403"
+		(property "Reference" "#PWR0401"
 			(at 35.56 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -20215,91 +17609,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 31.75 157.48 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f953ed53-1c89-417b-b58f-2ee08081b508")
-		(property "Reference" "#PWR0402"
-			(at 31.75 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.27 1.27)
-					(bold yes)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 31.75 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 31.75 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 31.75 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Consolas")
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e86ee59f-7d44-4123-8fb8-0371b91768ed")
-		)
-		(instances
-			(project "PIC16DevKit"
-				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0402")
+					(reference "#PWR0401")
 					(unit 1)
 				)
 			)
@@ -20316,7 +17626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe7e7aa4-dfae-4125-82ee-70500f357e72")
-		(property "Reference" "#PWR0411"
+		(property "Reference" "#PWR0409"
 			(at 49.53 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -20382,7 +17692,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0411")
+					(reference "#PWR0409")
 					(unit 1)
 				)
 			)
@@ -20399,7 +17709,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff1f5de2-256d-47d5-b9f0-0e0da97d369e")
-		(property "Reference" "#PWR0415"
+		(property "Reference" "#PWR0411"
 			(at 63.5 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -20466,7 +17776,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0415")
+					(reference "#PWR0411")
 					(unit 1)
 				)
 			)
@@ -20483,7 +17793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff691076-9219-4b7b-9177-516dfb00b977")
-		(property "Reference" "#PWR0430"
+		(property "Reference" "#PWR0424"
 			(at 219.075 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -20549,7 +17859,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/dceb7a93-1172-4461-96bc-c129bdd90128"
-					(reference "#PWR0430")
+					(reference "#PWR0424")
 					(unit 1)
 				)
 			)

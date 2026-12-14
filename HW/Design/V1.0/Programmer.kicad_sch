@@ -2894,18 +2894,6 @@
 		(color 0 0 0 0)
 		(uuid "f4d22f35-fe24-4268-a83b-aae9fac25134")
 	)
-	(no_connect
-		(at 129.54 41.91)
-		(uuid "5bdf4110-9682-40b2-8c42-19a3136ebd9f")
-	)
-	(no_connect
-		(at 180.34 21.59)
-		(uuid "9af8ae10-e012-486c-b289-5415170d3eb7")
-	)
-	(no_connect
-		(at 180.34 19.05)
-		(uuid "cd3cdd01-9fa6-4704-a24d-a1f075f1707b")
-	)
 	(wire
 		(pts
 			(xy 66.04 24.13) (xy 64.77 24.13)
@@ -2915,6 +2903,16 @@
 			(type default)
 		)
 		(uuid "02f31494-17c3-4fff-8a7f-950239045787")
+	)
+	(wire
+		(pts
+			(xy 121.285 46.99) (xy 129.54 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0439b94b-7c5c-48d7-ab53-b420f9a2bf81")
 	)
 	(wire
 		(pts
@@ -2968,7 +2966,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 46.99) (xy 121.92 46.99)
+			(xy 112.395 46.99) (xy 113.665 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2985,6 +2983,16 @@
 			(type default)
 		)
 		(uuid "35fa7a84-c3ee-40c3-bd06-1065313ae993")
+	)
+	(wire
+		(pts
+			(xy 53.34 21.59) (xy 53.34 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3896059a-9601-4b7b-b00a-224b9326daa3")
 	)
 	(wire
 		(pts
@@ -3328,7 +3336,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 48.26) (xy 120.65 46.99)
+			(xy 112.395 48.26) (xy 112.395 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3425,16 +3433,6 @@
 			(type default)
 		)
 		(uuid "f820f910-592e-4003-ba71-5f12c2574ee8")
-	)
-	(wire
-		(pts
-			(xy 53.34 21.59) (xy 53.34 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9098bc1-333f-4631-a914-f9bb1436331f")
 	)
 	(wire
 		(pts
@@ -3676,7 +3674,7 @@
 		)
 		(uuid "0f34c1a2-c67f-499b-a5dc-a41b06bfdd46")
 	)
-	(hierarchical_label "~{TG_PGM}"
+	(hierarchical_label "~{TG_~{PGM_INT}}"
 		(shape output)
 		(at 110.49 34.29 180)
 		(effects
@@ -3687,6 +3685,19 @@
 			(justify right)
 		)
 		(uuid "12a56231-0d87-4f43-8bb9-b0d2463835e2")
+	)
+	(hierarchical_label "VPPTG_DIV"
+		(shape input)
+		(at 180.34 21.59 0)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+				(color 0 72 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2d5c5ec2-dee5-443d-bfa6-f2fc23769968")
 	)
 	(hierarchical_label "TG_PGC"
 		(shape output)
@@ -3699,6 +3710,19 @@
 			(justify right)
 		)
 		(uuid "37e4a6de-337f-4fe3-af2d-62055cb11b41")
+	)
+	(hierarchical_label "VDDTG_DIV"
+		(shape input)
+		(at 180.34 19.05 0)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+				(color 0 72 0 1)
+			)
+			(justify left)
+		)
+		(uuid "48e85a2d-36f4-47ea-87b6-5ac5e236cbfe")
 	)
 	(hierarchical_label "TXD1"
 		(shape output)
@@ -3771,6 +3795,19 @@
 			(justify left)
 		)
 		(uuid "72b2ba11-f22b-4ec4-8560-2d06ead3025b")
+	)
+	(hierarchical_label "VBUS_DIV"
+		(shape input)
+		(at 129.54 41.91 180)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+				(color 0 72 0 1)
+			)
+			(justify right)
+		)
+		(uuid "8bdae320-b75c-4742-b420-a961e21dd294")
 	)
 	(hierarchical_label "TXD0"
 		(shape output)
@@ -4281,7 +4318,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c900d81-eb74-4e29-b415-1abe62ce47fd")
-		(property "Reference" "R306"
+		(property "Reference" "R305"
 			(at 110.49 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4377,7 +4414,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R306")
+					(reference "R305")
 					(unit 1)
 				)
 			)
@@ -4395,7 +4432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1daf168a-3be4-4d4c-b78d-4079b432b3c2")
-		(property "Reference" "#PWR0311"
+		(property "Reference" "#PWR0317"
 			(at 208.28 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4461,7 +4498,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0311")
+					(reference "#PWR0317")
 					(unit 1)
 				)
 			)
@@ -4480,7 +4517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "225f701f-9a9e-406c-9a66-6cbfcd9f99b3")
-		(property "Reference" "R311"
+		(property "Reference" "R310"
 			(at 199.39 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,7 +4613,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R311")
+					(reference "R310")
 					(unit 1)
 				)
 			)
@@ -4593,7 +4630,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f0d6388-dd2a-4ed6-851a-dbd6431db7ed")
-		(property "Reference" "#PWR0315"
+		(property "Reference" "#PWR0312"
 			(at 112.395 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4659,7 +4696,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0315")
+					(reference "#PWR0312")
 					(unit 1)
 				)
 			)
@@ -4676,7 +4713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3232e565-aceb-4f45-b6d7-fa76ae7e6ef9")
-		(property "Reference" "C303"
+		(property "Reference" "C307"
 			(at 212.09 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4770,7 +4807,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "C303")
+					(reference "C307")
 					(unit 1)
 				)
 			)
@@ -4877,7 +4914,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47698d8d-b8eb-4b4c-ab79-cb7251576401")
-		(property "Reference" "#PWR0314"
+		(property "Reference" "#PWR0311"
 			(at 112.395 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4948,7 +4985,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0314")
+					(reference "#PWR0311")
 					(unit 1)
 				)
 			)
@@ -5351,7 +5388,7 @@
 	)
 	(symbol
 		(lib_id "Triet_KiCAD_Sym:CAP_CER")
-		(at 125.73 46.99 270)
+		(at 117.475 46.99 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5361,8 +5398,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b003a2e-4157-47b3-bd39-9e28790ed3cc")
-		(property "Reference" "C306"
-			(at 124.46 42.545 90)
+		(property "Reference" "C304"
+			(at 115.57 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5375,7 +5412,7 @@
 			)
 		)
 		(property "Value" "470nF"
-			(at 123.825 44.45 90)
+			(at 115.57 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5387,7 +5424,7 @@
 			)
 		)
 		(property "Footprint" "SAMPI:CAP0603"
-			(at 125.73 46.99 0)
+			(at 117.475 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5399,7 +5436,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 46.99 0)
+			(at 117.475 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5411,7 +5448,7 @@
 			)
 		)
 		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
-			(at 138.43 46.99 0)
+			(at 130.175 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5423,7 +5460,7 @@
 			)
 		)
 		(property "MFT" "Samsung"
-			(at 125.73 46.99 0)
+			(at 117.475 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5436,7 +5473,7 @@
 			)
 		)
 		(property "MNP" "CL10B104KB8NNNC"
-			(at 125.73 46.99 0)
+			(at 117.475 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5457,7 +5494,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "C306")
+					(reference "C304")
 					(unit 1)
 				)
 			)
@@ -5947,7 +5984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8875a2fe-eea1-44e8-a252-b0bfda1ed24b")
-		(property "Reference" "C307"
+		(property "Reference" "C306"
 			(at 125.73 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6043,7 +6080,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "C307")
+					(reference "C306")
 					(unit 1)
 				)
 			)
@@ -6174,7 +6211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89f85017-b016-4002-85ca-20aff155fd02")
-		(property "Reference" "#PWR0317"
+		(property "Reference" "#PWR0313"
 			(at 120.65 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6240,7 +6277,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0317")
+					(reference "#PWR0313")
 					(unit 1)
 				)
 			)
@@ -6364,7 +6401,7 @@
 	(symbol
 		(lib_name "LED_1")
 		(lib_id "Triet_KiCAD_Sym:LED")
-		(at 53.34 36.83 270)
+		(at 53.34 29.21 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6375,7 +6412,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f9e22ba-d3fb-43c0-a14f-2149448e3f8d")
 		(property "Reference" "D301"
-			(at 58.42 36.2584 90)
+			(at 58.42 28.6384 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6388,7 +6425,7 @@
 			)
 		)
 		(property "Value" "TGRD"
-			(at 58.42 38.7985 90)
+			(at 58.42 31.1785 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6400,7 +6437,7 @@
 			)
 		)
 		(property "Footprint" "SAMPI:LED0603"
-			(at 50.165 36.83 0)
+			(at 50.165 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6412,7 +6449,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 36.83 0)
+			(at 53.34 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6424,7 +6461,7 @@
 			)
 		)
 		(property "Description" "LED BLUE DIFFUSED 0603 SMD"
-			(at 53.34 36.83 0)
+			(at 53.34 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6436,7 +6473,7 @@
 			)
 		)
 		(property "MFT" "Harvatek"
-			(at 53.34 36.83 0)
+			(at 53.34 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6449,7 +6486,7 @@
 			)
 		)
 		(property "MNP" "B19Y1NB--20C000113U1930"
-			(at 53.34 36.83 0)
+			(at 53.34 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6488,7 +6525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92eabecd-c216-4f12-8e38-5d6191b2f7e1")
-		(property "Reference" "#PWR0310"
+		(property "Reference" "#PWR0316"
 			(at 208.28 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6559,7 +6596,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0310")
+					(reference "#PWR0316")
 					(unit 1)
 				)
 			)
@@ -6577,7 +6614,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1c862fa-f000-4f7d-802f-2761055a8f50")
-		(property "Reference" "C304"
+		(property "Reference" "C303"
 			(at 109.855 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6673,7 +6710,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "C304")
+					(reference "C303")
 					(unit 1)
 				)
 			)
@@ -6813,7 +6850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6a85b6a-14aa-4939-bca5-3181501a6d2c")
-		(property "Reference" "R309"
+		(property "Reference" "R308"
 			(at 190.5 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6909,7 +6946,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R309")
+					(reference "R308")
 					(unit 1)
 				)
 			)
@@ -6927,7 +6964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa147fb6-9355-46b2-a699-49776d98c9f4")
-		(property "Reference" "#PWR0319"
+		(property "Reference" "#PWR0315"
 			(at 181.61 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6993,7 +7030,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0319")
+					(reference "#PWR0315")
 					(unit 1)
 				)
 			)
@@ -7001,7 +7038,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 48.26 0)
+		(at 112.395 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7010,8 +7047,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa49eb55-eb5f-4c4e-83fd-e2007665e487")
-		(property "Reference" "#PWR0316"
-			(at 120.65 54.61 0)
+		(property "Reference" "#PWR0310"
+			(at 112.395 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7024,7 +7061,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 52.07 0)
+			(at 112.395 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7035,7 +7072,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 48.26 0)
+			(at 112.395 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7047,7 +7084,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 48.26 0)
+			(at 112.395 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7059,7 +7096,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 48.26 0)
+			(at 112.395 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7076,7 +7113,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0316")
+					(reference "#PWR0310")
 					(unit 1)
 				)
 			)
@@ -7094,7 +7131,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad74bf23-7625-408d-b33f-58603b0c3062")
-		(property "Reference" "R307"
+		(property "Reference" "R306"
 			(at 110.49 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7190,7 +7227,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R307")
+					(reference "R306")
 					(unit 1)
 				)
 			)
@@ -7292,7 +7329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7a67ec4-8402-4540-9d6f-6b2119012d33")
-		(property "Reference" "R310"
+		(property "Reference" "R309"
 			(at 190.5 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7388,7 +7425,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R310")
+					(reference "R309")
 					(unit 1)
 				)
 			)
@@ -7489,7 +7526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1bc7e6e-8782-4972-8417-78ffd107d9d5")
-		(property "Reference" "R308"
+		(property "Reference" "R307"
 			(at 119.38 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7585,7 +7622,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R308")
+					(reference "R307")
 					(unit 1)
 				)
 			)
@@ -7594,7 +7631,7 @@
 	(symbol
 		(lib_name "RES_5")
 		(lib_id "SAMPI:RES")
-		(at 50.8 30.48 90)
+		(at 50.8 38.1 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7604,7 +7641,7 @@
 		(dnp no)
 		(uuid "d5dd14ba-f1ef-4cbd-8bb5-d355fc83d626")
 		(property "Reference" "R301"
-			(at 54.61 27.94 90)
+			(at 54.61 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7617,7 +7654,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 54.61 30.4801 90)
+			(at 54.61 38.1001 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7629,7 +7666,7 @@
 			)
 		)
 		(property "Footprint" "SAMPI:RES0603"
-			(at 51.054 30.48 90)
+			(at 51.054 38.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7641,7 +7678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 51.054 30.48 90)
+			(at 51.054 38.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7653,7 +7690,7 @@
 			)
 		)
 		(property "Description" "RES 330R OHM 5% 1/10W 0603"
-			(at 50.8 19.05 0)
+			(at 50.8 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7665,7 +7702,7 @@
 			)
 		)
 		(property "MFT" "Yageo"
-			(at 50.8 30.48 0)
+			(at 50.8 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7678,7 +7715,7 @@
 			)
 		)
 		(property "MNP" "RC0603JR-07330RL"
-			(at 50.8 30.48 0)
+			(at 50.8 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7718,7 +7755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dea9d242-0a00-4031-a14e-93e9f5075dab")
-		(property "Reference" "R312"
+		(property "Reference" "R311"
 			(at 199.39 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7814,7 +7851,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R312")
+					(reference "R311")
 					(unit 1)
 				)
 			)
@@ -7832,7 +7869,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7ec27d7-2a7f-410e-912b-b9355d5456f6")
-		(property "Reference" "R305"
+		(property "Reference" "R312"
 			(at 209.55 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7928,7 +7965,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "R305")
+					(reference "R312")
 					(unit 1)
 				)
 			)
@@ -7945,7 +7982,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1d6351d-9c38-4047-b258-0a89009851be")
-		(property "Reference" "#PWR0318"
+		(property "Reference" "#PWR0314"
 			(at 128.27 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -8011,7 +8048,7 @@
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a/6fab4358-8edb-4c81-8f5e-6901c5551004"
-					(reference "#PWR0318")
+					(reference "#PWR0314")
 					(unit 1)
 				)
 			)

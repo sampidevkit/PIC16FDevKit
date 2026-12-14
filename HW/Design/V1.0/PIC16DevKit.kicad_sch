@@ -27,6 +27,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 43.18) (xy 63.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d1004f9-ce37-4d5c-9384-f34fa7b07265")
+	)
+	(wire
+		(pts
 			(xy 50.8 29.845) (xy 63.5 29.845)
 		)
 		(stroke
@@ -127,6 +137,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 38.1) (xy 63.5 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41e94b6a-4d44-430d-bfb3-cbc0594ac1c3")
+	)
+	(wire
+		(pts
 			(xy 88.9 29.845) (xy 93.345 29.845)
 		)
 		(stroke
@@ -204,6 +224,26 @@
 			(type default)
 		)
 		(uuid "a81828e5-4f89-47e8-bab3-365980e2992f")
+	)
+	(wire
+		(pts
+			(xy 50.8 61.595) (xy 101.6 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "add90c73-0cf9-4392-b015-9c62d6ad9137")
+	)
+	(wire
+		(pts
+			(xy 50.8 40.64) (xy 63.5 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b78be693-e8f8-4424-a75d-37821491957a")
 	)
 	(wire
 		(pts
@@ -448,7 +488,7 @@
 				(justify left)
 			)
 		)
-		(pin "~{TG_PGM}" output
+		(pin "~{TG_~{PGM_INT}}" output
 			(at 88.9 55.245 0)
 			(uuid "b3469031-8351-4a0d-80bd-7eda837b9890")
 			(effects
@@ -503,6 +543,36 @@
 				(justify right)
 			)
 		)
+		(pin "VBUS_DIV" input
+			(at 63.5 38.1 180)
+			(uuid "2ca410a7-01dc-4191-8931-e5dc4ef57d2c")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDDTG_DIV" input
+			(at 63.5 40.64 180)
+			(uuid "9af41a79-1f7f-4372-afad-6b6290e2b69e")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "VPPTG_DIV" input
+			(at 63.5 43.18 180)
+			(uuid "179ef578-4028-4298-94a7-b124f29eab26")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a"
@@ -513,7 +583,7 @@
 	)
 	(sheet
 		(at 101.6 25.4)
-		(size 25.4 31.75)
+		(size 25.4 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -541,7 +611,7 @@
 			)
 		)
 		(property "Sheetfile" "TARGET_MCU.kicad_sch"
-			(at 101.6 57.633 0)
+			(at 101.6 63.983 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -607,7 +677,7 @@
 				(justify left)
 			)
 		)
-		(pin "~{PGM_UBT}" input
+		(pin "~{PGM_INT}" bidirectional
 			(at 101.6 55.245 180)
 			(uuid "c4c3519b-29e1-40ee-884a-a35878c81dbb")
 			(effects
@@ -618,7 +688,7 @@
 				(justify left)
 			)
 		)
-		(pin "PGC_SCL" input
+		(pin "PGC_SCL" bidirectional
 			(at 101.6 52.705 180)
 			(uuid "481b12b9-032a-41f4-b3bf-797e9da57600")
 			(effects
@@ -662,6 +732,16 @@
 				(justify left)
 			)
 		)
+		(pin "VDC_DIV" input
+			(at 101.6 61.595 180)
+			(uuid "198af03a-c8a6-4ea5-9dcb-ae6af126f38e")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "PIC16DevKit"
 				(path "/17281b91-3f9a-4e36-96b2-66002b412b3a"
@@ -672,7 +752,7 @@
 	)
 	(sheet
 		(at 31.75 25.4)
-		(size 19.05 31.75)
+		(size 19.05 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -700,7 +780,7 @@
 			)
 		)
 		(property "Sheetfile" "POWER.kicad_sch"
-			(at 31.75 57.633 0)
+			(at 31.75 63.983 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -761,6 +841,46 @@
 			(effects
 				(font
 					(face "Consolas")
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_DIV" output
+			(at 50.8 38.1 0)
+			(uuid "3443f91c-f5fa-4d0a-abec-54b83cfa7e71")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDDTG_DIV" output
+			(at 50.8 40.64 0)
+			(uuid "c1846f2f-8ecc-4ca8-b0c6-af49d2e5ba9c")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "VPPTG_DIV" output
+			(at 50.8 43.18 0)
+			(uuid "df289c33-8380-4ba5-bacb-cfd14d1ca10d")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDC_DIV" output
+			(at 50.8 61.595 0)
+			(uuid "434ba9f7-90b6-40d8-bf41-83d24601ca5e")
+			(effects
+				(font
 					(size 1.016 1.016)
 				)
 				(justify right)
