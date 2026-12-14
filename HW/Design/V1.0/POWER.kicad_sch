@@ -21226,7 +21226,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b2a8116-9d0a-410e-b0ce-1870433cf4bd")
+			(uuid "6b2a8116-9d0a-410e-b0ce-1870433cf4be")
 		)
 		(instances
 			(project "PIC16DevKit"

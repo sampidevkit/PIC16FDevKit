@@ -2946,16 +2946,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 34.29) (xy 129.54 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16055806-dcc1-46ec-b45d-eaf28138134a")
-	)
-	(wire
-		(pts
 			(xy 93.98 31.75) (xy 93.98 33.655)
 		)
 		(stroke
@@ -3016,6 +3006,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 44.45) (xy 180.34 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45c3d7d7-cae2-4ed9-a89b-b103a2387312")
+	)
+	(wire
+		(pts
 			(xy 180.34 29.21) (xy 190.5 29.21)
 		)
 		(stroke
@@ -3046,7 +3046,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 34.29) (xy 111.76 34.29)
+			(xy 190.5 44.45) (xy 189.23 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3534,7 +3534,7 @@
 	)
 	(global_label "LED_BUSY"
 		(shape output)
-		(at 129.54 31.75 180)
+		(at 129.54 36.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3545,7 +3545,7 @@
 		)
 		(uuid "44f83005-36ff-417a-8451-3e88bf796718")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.0805 31.75 0)
+			(at 121.0805 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3586,7 +3586,7 @@
 	)
 	(global_label "~{BT_FNC}"
 		(shape input)
-		(at 129.54 36.83 180)
+		(at 129.54 31.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3597,7 +3597,7 @@
 		)
 		(uuid "5d2aeb55-1a7e-47b5-b3c1-d9a60d71e8ed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.6429 36.83 0)
+			(at 122.6429 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3612,7 +3612,7 @@
 	)
 	(global_label "TG_MCLR"
 		(shape output)
-		(at 180.34 26.67 0)
+		(at 180.34 41.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3623,7 +3623,7 @@
 		)
 		(uuid "97be4546-eb07-4169-b02a-bfb2939d2ab4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.0183 26.67 0)
+			(at 188.0183 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3638,7 +3638,7 @@
 	)
 	(global_label "LED_TGRDY"
 		(shape output)
-		(at 129.54 29.21 180)
+		(at 129.54 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3649,7 +3649,7 @@
 		)
 		(uuid "f22fba19-187e-443f-a977-90d92225200f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.2993 29.21 0)
+			(at 120.2993 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3664,19 +3664,7 @@
 	)
 	(hierarchical_label "V33_EN"
 		(shape output)
-		(at 180.34 24.13 0)
-		(effects
-			(font
-				(face "Consolas")
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "0f34c1a2-c67f-499b-a5dc-a41b06bfdd46")
-	)
-	(hierarchical_label "~{TG_~{PGM_INT}}"
-		(shape output)
-		(at 110.49 34.29 180)
+		(at 129.54 29.21 180)
 		(effects
 			(font
 				(face "Consolas")
@@ -3684,11 +3672,23 @@
 			)
 			(justify right)
 		)
+		(uuid "0f34c1a2-c67f-499b-a5dc-a41b06bfdd46")
+	)
+	(hierarchical_label "~{TG_~{PGM_INT}}"
+		(shape output)
+		(at 190.5 44.45 0)
+		(effects
+			(font
+				(face "Consolas")
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
 		(uuid "12a56231-0d87-4f43-8bb9-b0d2463835e2")
 	)
 	(hierarchical_label "VPPTG_DIV"
 		(shape input)
-		(at 180.34 21.59 0)
+		(at 180.34 26.67 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -3762,7 +3762,7 @@
 	)
 	(hierarchical_label "~{VTG_EN}"
 		(shape output)
-		(at 180.34 41.91 0)
+		(at 180.34 21.59 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -3786,7 +3786,7 @@
 	)
 	(hierarchical_label "VPP_EN"
 		(shape output)
-		(at 180.34 44.45 0)
+		(at 180.34 24.13 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -7122,7 +7122,7 @@
 	(symbol
 		(lib_name "RES_6")
 		(lib_id "SAMPI:RES")
-		(at 116.84 36.83 180)
+		(at 184.15 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7132,7 +7132,7 @@
 		(dnp no)
 		(uuid "ad74bf23-7625-408d-b33f-58603b0c3062")
 		(property "Reference" "R306"
-			(at 110.49 35.56 0)
+			(at 190.5 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7145,7 +7145,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 116.84 35.56 0)
+			(at 184.15 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7157,7 +7157,7 @@
 			)
 		)
 		(property "Footprint" "SAMPI:RES0603"
-			(at 116.84 36.576 90)
+			(at 184.15 42.164 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7169,7 +7169,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 36.576 90)
+			(at 184.15 42.164 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7181,7 +7181,7 @@
 			)
 		)
 		(property "Description" "RES 330R OHM 5% 1/10W 0603"
-			(at 105.41 36.83 0)
+			(at 195.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7193,7 +7193,7 @@
 			)
 		)
 		(property "MFT" "Yageo"
-			(at 116.84 36.83 0)
+			(at 184.15 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7206,7 +7206,7 @@
 			)
 		)
 		(property "MNP" "RC0603JR-07330RL"
-			(at 116.84 36.83 0)
+			(at 184.15 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8057,6 +8057,7 @@
 	(symbol
 		(lib_id "SAMPI:BT2")
 		(at 97.79 36.83 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8064,10 +8065,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f7dd8f2c-44f2-455e-a32c-aabfdb6da27b")
 		(property "Reference" "BT301"
-			(at 96.52 35.5599 90)
+			(at 96.52 36.195 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8145,7 +8145,7 @@
 			)
 		)
 		(property "MNP" "TS04-66-73-BK-100-SMT"
-			(at 88.265 36.195 0)
+			(at 88.265 37.465 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
