@@ -2936,6 +2936,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 29.21) (xy 111.76 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "141791f7-f00e-4d06-bd0a-c0368c962b1c")
+	)
+	(wire
+		(pts
 			(xy 80.645 59.69) (xy 79.375 59.69)
 		)
 		(stroke
@@ -2966,16 +2976,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 19.05) (xy 120.65 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35fa7a84-c3ee-40c3-bd06-1065313ae993")
-	)
-	(wire
-		(pts
 			(xy 53.34 21.59) (xy 53.34 25.4)
 		)
 		(stroke
@@ -2993,16 +2993,6 @@
 			(type default)
 		)
 		(uuid "39ccb74f-43d3-4e89-b041-e856d2bf9ef1")
-	)
-	(wire
-		(pts
-			(xy 128.27 19.05) (xy 129.54 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b78d980-3e64-430b-9206-d6513b5c834c")
 	)
 	(wire
 		(pts
@@ -3366,6 +3356,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 29.21) (xy 129.54 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd3fc0d1-1ff4-4ca5-bd26-f5f89da13b9e")
+	)
+	(wire
+		(pts
 			(xy 181.61 54.61) (xy 181.61 57.15)
 		)
 		(stroke
@@ -3664,7 +3664,7 @@
 	)
 	(hierarchical_label "V33_EN"
 		(shape output)
-		(at 129.54 29.21 180)
+		(at 129.54 19.05 180)
 		(effects
 			(font
 				(face "Consolas")
@@ -3688,7 +3688,7 @@
 	)
 	(hierarchical_label "VPPTG_DIV"
 		(shape input)
-		(at 180.34 26.67 0)
+		(at 180.34 24.13 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -3701,7 +3701,7 @@
 	)
 	(hierarchical_label "TG_PGC"
 		(shape output)
-		(at 119.38 19.05 180)
+		(at 110.49 29.21 180)
 		(effects
 			(font
 				(face "Consolas")
@@ -3762,7 +3762,7 @@
 	)
 	(hierarchical_label "~{VTG_EN}"
 		(shape output)
-		(at 180.34 21.59 0)
+		(at 180.34 26.67 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -3786,7 +3786,7 @@
 	)
 	(hierarchical_label "VPP_EN"
 		(shape output)
-		(at 180.34 24.13 0)
+		(at 180.34 21.59 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -7517,7 +7517,7 @@
 	(symbol
 		(lib_name "RES_6")
 		(lib_id "SAMPI:RES")
-		(at 125.73 21.59 180)
+		(at 116.84 31.75 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7527,7 +7527,7 @@
 		(dnp no)
 		(uuid "d1bc7e6e-8782-4972-8417-78ffd107d9d5")
 		(property "Reference" "R307"
-			(at 119.38 20.32 0)
+			(at 110.49 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7540,7 +7540,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 125.73 20.32 0)
+			(at 116.84 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7552,7 +7552,7 @@
 			)
 		)
 		(property "Footprint" "SAMPI:RES0603"
-			(at 125.73 21.336 90)
+			(at 116.84 31.496 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7564,7 +7564,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 21.336 90)
+			(at 116.84 31.496 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7576,7 +7576,7 @@
 			)
 		)
 		(property "Description" "RES 330R OHM 5% 1/10W 0603"
-			(at 114.3 21.59 0)
+			(at 105.41 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7588,7 +7588,7 @@
 			)
 		)
 		(property "MFT" "Yageo"
-			(at 125.73 21.59 0)
+			(at 116.84 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7601,7 +7601,7 @@
 			)
 		)
 		(property "MNP" "RC0603JR-07330RL"
-			(at 125.73 21.59 0)
+			(at 116.84 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
