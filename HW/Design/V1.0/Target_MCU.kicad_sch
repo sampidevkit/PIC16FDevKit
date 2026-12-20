@@ -9418,7 +9418,7 @@
 	)
 	(global_label "INT0"
 		(shape input)
-		(at 113.03 59.69 0)
+		(at 113.03 74.93 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9429,7 +9429,7 @@
 		)
 		(uuid "21a752e4-9e6e-4244-be84-f53b44d631fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.3648 59.69 0)
+			(at 118.3648 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9679,7 +9679,7 @@
 	)
 	(global_label "INT2"
 		(shape input)
-		(at 113.03 74.93 0)
+		(at 113.03 59.69 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9690,7 +9690,7 @@
 		)
 		(uuid "4a22bd58-361c-43ea-8838-9dd207adf89f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.3648 74.93 0)
+			(at 118.3648 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9729,7 +9729,7 @@
 			)
 		)
 	)
-	(global_label "INT2"
+	(global_label "INT0"
 		(shape input)
 		(at 96.52 133.35 270)
 		(fields_autoplaced yes)
