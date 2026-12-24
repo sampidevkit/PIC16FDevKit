@@ -1,7 +1,7 @@
 #ifndef INTERNAL_MEMORY_MAPS_H
 #define	INTERNAL_MEMORY_MAPS_H
 
-#include <stdint.h>
+#include "common/libdef.h"
 #include "system/system.h"
 
 #define SRAM_BEGIN_ADDR     0x806000U
@@ -26,13 +26,13 @@ typedef struct {
     uint32_t BEGIN_ADDR;
     uint32_t PAGE_COUNT;
     uint32_t END_ADDR;
-} inter_memmap_t;
+} __attribute_packed__ inter_memmap_t;
 
 typedef struct {
     uint32_t RtccTs;
     uint8_t BootCnt;
     uint8_t AppCnt;
-} noinit_t;
+} __attribute_packed__ noinit_t;
 
 noinit_t *NoInitMem(void);
 const inter_memmap_t *BootMem(void); // return boot memory info

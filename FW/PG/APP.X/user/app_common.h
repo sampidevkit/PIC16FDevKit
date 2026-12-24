@@ -20,7 +20,7 @@ typedef struct {
     uint8_t Backup;
     uint16_t Retry;
     appstate_t State;
-} apptask_cxt_t;
+} __attribute_packed__ apptask_cxt_t;
 
 #define apptask_set_Task(st)        do{AppTask.State=APP_STATE_DONE; AppTask.Retry=0; \
                                         AppTask.Backup=AppTask.Next; \

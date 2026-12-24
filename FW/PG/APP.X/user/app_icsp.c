@@ -14,7 +14,7 @@ static struct
     tick_timer_t Tick;
     uint16_t Cnt;
     uint8_t DoNext;
-} TaskCxt;
+} __attribute_packed__ TaskCxt;
 
 void APP_ICSP_Tasks(void) // <editor-fold defaultstate="collapsed" desc="APP ICSP task">
 {

@@ -35,14 +35,14 @@ typedef struct
      Receiver Non-Functional after Detection of Inconsistent Synchronization Field
      */
     uint8_t Rfu;
-} taskcxt_t;
+} __attribute_packed__ taskcxt_t;
 
 typedef struct
 {
     uint8_t DgCnt;
     uint16_t Len;
     uint8_t Data[518];
-} framecxt_t;
+} __attribute_packed__ framecxt_t;
 
 typedef void (*func_ptr_t)(void);
 
