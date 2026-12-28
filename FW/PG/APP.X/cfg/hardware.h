@@ -11,11 +11,12 @@
 #include <util/delay.h>
 #include <avr/pgmspace.h>
 
-#include "system/system_tick.h"
-#include "system/task_manager.h"
-#include "misc/util.h"
+#include <time.h>
 
 #define ClrWdt()        wdt_reset()
 #define SoftReset()     RSTCTRL_SoftwareReset()
+
+time_t GetBuildTimeStamp(void);
+void System_Display(void);
 
 #endif

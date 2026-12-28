@@ -2,6 +2,8 @@
 #include "hardware.h"
 
 static bool vcp_is_opened=false;
+static simple_fnc_t VCP_PortOpenedCallback=NULL;
+static simple_fnc_t VCP_PortClosedCallback=NULL;
 
 void VCP_Tasks(void)
 {
@@ -14,7 +16,9 @@ void VCP_Tasks(void)
             if(vcp_is_opened==false)
             {
                 vcp_is_opened=true;
-                VCP_PortOpenedCallback();
+
+                if(VCP_PortOpenedCallback)
+                    VCP_PortOpenedCallback();
             }
         }
         else
@@ -26,15 +30,27 @@ void VCP_Tasks(void)
     {
         goto CLOSE_PORT;
     }
-    
+
     return;
-    
+
 CLOSE_PORT:
     if(vcp_is_opened==true)
     {
         vcp_is_opened=false;
-        VCP_PortClosedCallback();
+
+        if(VCP_PortClosedCallback)
+            VCP_PortClosedCallback();
     }
+}
+
+void VCP_SetPortOpenedCallback(void (*pFnc)(void))
+{
+    VCP_PortOpenedCallback=(simple_fnc_t) pFnc;
+}
+
+void VCP_SetPortClosedCallback(void (*pFnc)(void))
+{
+    VCP_PortClosedCallback=(simple_fnc_t) pFnc;
 }
 
 void VCP_Init(void)

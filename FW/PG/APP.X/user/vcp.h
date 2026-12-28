@@ -7,8 +7,8 @@ void VCP_Init(void);
 void VCP_Deinit(void);
 void VCP_Tasks(void);
 
-void VCP_PortOpenedCallback(void);
-void VCP_PortClosedCallback(void);
+void VCP_SetPortOpenedCallback(void (*pFnc)(void));
+void VCP_SetPortClosedCallback(void (*pFnc)(void));
 bool VCP_IsOpenned(void);
 bool VCP_IsRxReady(void);
 uint8_t VCP_RxByte(void);

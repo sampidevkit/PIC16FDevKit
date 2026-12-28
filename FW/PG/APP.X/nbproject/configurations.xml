@@ -21,10 +21,13 @@
         </logicalFolder>
         <logicalFolder name="misc" displayName="misc" projectFiles="true">
           <itemPath>../../CLib/misc/util.h</itemPath>
+          <itemPath>../../CLib/misc/button.h</itemPath>
+          <itemPath>../../CLib/misc/indicator.h</itemPath>
         </logicalFolder>
         <logicalFolder name="system" displayName="system" projectFiles="true">
           <itemPath>../../CLib/system/system_tick.h</itemPath>
-          <itemPath>../../CLib/system/task_manager.h</itemPath>
+          <itemPath>../../CLib/system/soft_rtcc.h</itemPath>
+          <itemPath>../../CLib/system/gpio.h</itemPath>
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="MCC Generated Files"
@@ -127,6 +130,7 @@
         <itemPath>user/app_uart.h</itemPath>
         <itemPath>user/app_common.h</itemPath>
         <itemPath>user/volt_monitor.h</itemPath>
+        <itemPath>user/device_config.h</itemPath>
       </logicalFolder>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
@@ -144,14 +148,18 @@
                    projectFiles="true">
       <logicalFolder name="f1" displayName="Cfg" projectFiles="true">
         <itemPath>cfg/system_tick_cfg.c</itemPath>
+        <itemPath>cfg/indicator_cfg.c</itemPath>
       </logicalFolder>
       <logicalFolder name="CLib" displayName="CLib" projectFiles="true">
         <logicalFolder name="misc" displayName="misc" projectFiles="true">
           <itemPath>../../CLib/misc/util.c</itemPath>
+          <itemPath>../../CLib/misc/button.c</itemPath>
+          <itemPath>../../CLib/misc/indicator.c</itemPath>
         </logicalFolder>
         <logicalFolder name="system" displayName="system" projectFiles="true">
           <itemPath>../../CLib/system/system_tick.c</itemPath>
-          <itemPath>../../CLib/system/task_manager.c</itemPath>
+          <itemPath>../../CLib/system/soft_rtcc.c</itemPath>
+          <itemPath>../../CLib/system/gpio_avr.c</itemPath>
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="mcc_generated_files"
@@ -253,6 +261,7 @@
         <itemPath>user/app_icsp.c</itemPath>
         <itemPath>user/app_uart.c</itemPath>
         <itemPath>user/volt_monitor.c</itemPath>
+        <itemPath>user/device_config.c</itemPath>
       </logicalFolder>
       <itemPath>main.c</itemPath>
     </logicalFolder>

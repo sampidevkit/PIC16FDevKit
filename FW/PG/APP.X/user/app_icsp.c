@@ -16,21 +16,9 @@ static struct
     uint8_t DoNext;
 } __attribute_packed__ TaskCxt;
 
-void APP_ICSP_Tasks(void) // <editor-fold defaultstate="collapsed" desc="APP ICSP task">
+appstate_t APP_ICSP_Tasks(void) // <editor-fold defaultstate="collapsed" desc="APP ICSP task">
 {
-    if(Tick_Timer_Is_Over_Ms(TaskCxt.Tick, 500))
-        LED_BUSY_Toggle();
-    
-    if(VCP_IsOpenned())
-    {
-        if(VCP_IsTxReady())
-        {
-            if(VCP_IsRxReady())
-            {
-                VCP_TxByte(VCP_RxByte());
-            }
-        }
-    }
+    return APP_STATE_BUSY;
 } // </editor-fold>
 
 void APP_ICSP_Init(void) // <editor-fold defaultstate="collapsed" desc="APP ICSP init">

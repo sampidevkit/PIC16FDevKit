@@ -101,8 +101,8 @@
       </logicalFolder>
       <logicalFolder name="f2" displayName="User" projectFiles="true">
         <itemPath>user/bld.h</itemPath>
-        <itemPath>user/internal_memory_maps.h</itemPath>
-        <itemPath>user/vcp.h</itemPath>
+        <itemPath>../APP.X/user/internal_memory_maps.h</itemPath>
+        <itemPath>../APP.X/user/vcp.h</itemPath>
       </logicalFolder>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
@@ -202,9 +202,9 @@
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="f2" displayName="User" projectFiles="true">
-        <itemPath>user/vcp.c</itemPath>
-        <itemPath>user/internal_memory_maps.c</itemPath>
         <itemPath>user/bld.c</itemPath>
+        <itemPath>../APP.X/user/internal_memory_maps.c</itemPath>
+        <itemPath>../APP.X/user/vcp.c</itemPath>
       </logicalFolder>
       <itemPath>main.c</itemPath>
     </logicalFolder>
@@ -214,6 +214,9 @@
     <Elem>../../../Docs</Elem>
     <Elem>../../../HW/Production/V0.1/Sch</Elem>
     <Elem>../../CLib</Elem>
+    <Elem>../APP.X/user</Elem>
+    <Elem>../APP.X/cfg</Elem>
+    <Elem>../APP.X/mcc_generated_files</Elem>
   </sourceRootList>
   <projectmakefile>Makefile</projectmakefile>
   <confs>
@@ -226,7 +229,7 @@
         <platformTool>noID</platformTool>
         <languageToolchain>XC8</languageToolchain>
         <languageToolchainVersion>4.00</languageToolchainVersion>
-        <platform>2</platform>
+        <platform>3</platform>
       </toolsSet>
       <packs>
         <pack name="AVR-Dx_DFP" vendor="Microchip" version="2.8.343"/>
@@ -267,7 +270,7 @@
         <property key="define-macros" value="__XC__"/>
         <property key="disable-optimizations" value="false"/>
         <property key="extra-include-directories"
-                  value="mcc_generated_files;mcc_generated_files/usb;mcc_generated_files/usb/usb_common;mcc_generated_files/usb/usb_peripheral;mcc_generated_files/usb/usb_vendor;mcc_generated_files/usb/usb_hid;mcc_generated_files/usb/usb_cdc;mcc_generated_files/usb/usb_cdc/circular_buffer;user;cfg;../../CLib"/>
+                  value="mcc_generated_files;mcc_generated_files/usb;mcc_generated_files/usb/usb_common;mcc_generated_files/usb/usb_peripheral;mcc_generated_files/usb/usb_vendor;mcc_generated_files/usb/usb_hid;mcc_generated_files/usb/usb_cdc;mcc_generated_files/usb/usb_cdc/circular_buffer;user;cfg;../../CLib;../APP.X/user"/>
         <property key="favor-optimization-for" value="-speed,+space"/>
         <property key="garbage-collect-data" value="true"/>
         <property key="garbage-collect-functions" value="true"/>
@@ -296,24 +299,15 @@
       <HI-TECH-LINK>
         <property key="additional-options-checksum" value=""/>
         <property key="additional-options-checksumAVR" value=""/>
-        <property key="additional-options-checksumAVR2" value="0"/>
         <property key="additional-options-code-offset" value=""/>
         <property key="additional-options-command-line" value=""/>
         <property key="additional-options-errata" value=""/>
         <property key="additional-options-extend-address" value="false"/>
-        <property key="additional-options-fillAVR2" value="0"/>
         <property key="additional-options-trace-type" value=""/>
         <property key="additional-options-use-response-files" value="false"/>
         <property key="backup-reset-condition-flags" value="false"/>
         <property key="calibrate-oscillator" value="false"/>
         <property key="calibrate-oscillator-value" value="0x3400"/>
-        <property key="checksum-flash-options-addressce" value=""/>
-        <property key="checksum-flash-options-addresscs" value=""/>
-        <property key="checksum-flash-options-algorithmc"
-                  value="Select checksum algorithm"/>
-        <property key="checksum-flash-options-destc" value=""/>
-        <property key="checksum-flash-options-offsetc" value="0xFFFF"/>
-        <property key="checksum-flash-options-widthc" value="2"/>
         <property key="clear-bss" value="true"/>
         <property key="code-model-external" value="wordwrite"/>
         <property key="code-model-rom" value=""/>
@@ -329,16 +323,12 @@
         <property key="display-psect-usage" value="false"/>
         <property key="extra-lib-directories" value=""/>
         <property key="fill-flash-options-addr" value=""/>
-        <property key="fill-flash-options-addrfe" value=""/>
-        <property key="fill-flash-options-addrfs" value=""/>
         <property key="fill-flash-options-const" value=""/>
-        <property key="fill-flash-options-constf" value=""/>
         <property key="fill-flash-options-how" value="0"/>
         <property key="fill-flash-options-inc-const" value="1"/>
         <property key="fill-flash-options-increment" value=""/>
         <property key="fill-flash-options-seq" value=""/>
         <property key="fill-flash-options-what" value="0"/>
-        <property key="fill-flash-options-wwidthf" value="2"/>
         <property key="format-hex-file-for-download" value="false"/>
         <property key="initialize-data" value="true"/>
         <property key="input-libraries" value="libm"/>

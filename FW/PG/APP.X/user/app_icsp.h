@@ -2,9 +2,10 @@
 #define APP_ICSP_H
 
 #include "common/libdef.h"
+#include "app_common.h"
 #include "project_cfg.h"
 
 void APP_ICSP_Init(void);
-void APP_ICSP_Tasks(void);
+appstate_t APP_ICSP_Tasks(void);
 
 #endif

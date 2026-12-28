@@ -1,6 +1,7 @@
-#include "volt_monitor.h"
-#include "system/system_tick.h"
 #include "hardware.h"
+#include "volt_monitor.h"
+#include "misc/util.h"
+#include "system/system_tick.h"
 
 #define ADC_VREF 2048 // mV
 #define ADC_RES 1024 // 10-bit

@@ -64,14 +64,19 @@ int8_t RTC_Initialize(void)
 
     while ((RTC.STATUS & RTC_CTRLABUSY_bm) != 0U) { /* Wait for CTRLA to be synchronized */
     }
-    // CORREN disabled; PRESCALER RTC Clock / 32; RTCEN enabled; RUNSTDBY disabled; 
-    RTC.CTRLA = 0x29;
+    // CORREN disabled; PRESCALER RTC Clock / 32; RTCEN enabled; RUNSTDBY enabled; 
+    RTC.CTRLA = 0xA9;
 
-    // PI disabled; 
-	RTC.PITINTCTRL = 0x0;
+    // PI enabled; 
+	RTC.PITINTCTRL = 0x1;
 
     // DBGRUN disabled; 
     RTC.PITDBGCTRL = 0x0;
+
+    while ((RTC.PITSTATUS & RTC_CTRLBUSY_bm) != 0U) { /* Wait for PITCTRLA to be synchronized */
+    }
+    // PERIOD RTC Clock Cycles 1024; PITEN enabled; 
+    RTC.PITCTRLA = 0x49;
 
     return 0;
 }

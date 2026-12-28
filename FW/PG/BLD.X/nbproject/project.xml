@@ -14,6 +14,9 @@
                 <sourceRootElem>../../../Docs</sourceRootElem>
                 <sourceRootElem>../../../HW/Production/V0.1/Sch</sourceRootElem>
                 <sourceRootElem>../../CLib</sourceRootElem>
+                <sourceRootElem>../APP.X/user</sourceRootElem>
+                <sourceRootElem>../APP.X/cfg</sourceRootElem>
+                <sourceRootElem>../APP.X/mcc_generated_files</sourceRootElem>
             </sourceRootList>
             <confList>
                 <confElem>

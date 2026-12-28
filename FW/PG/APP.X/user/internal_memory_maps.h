@@ -22,6 +22,10 @@
 #define APPDATA_END_ADDR    ((uint32_t) FLASHEND)
 #endif
 
+#define MAGIC_START_KEY     0x55AA
+#define MAGIC_STOP_KEY      0xAA55
+#define MAGIC_EXCEPT_KEY    0x5A5A
+
 typedef struct {
     uint32_t BEGIN_ADDR;
     uint32_t PAGE_COUNT;
@@ -29,9 +33,12 @@ typedef struct {
 } __attribute_packed__ inter_memmap_t;
 
 typedef struct {
+    uint16_t Start;
     uint32_t RtccTs;
     uint8_t BootCnt;
     uint8_t AppCnt;
+    uint16_t Except;
+    uint16_t Stop;
 } __attribute_packed__ noinit_t;
 
 noinit_t *NoInitMem(void);
@@ -41,5 +48,11 @@ const inter_memmap_t *AppDataMem(void); // return appdata memory info
 const inter_memmap_t *EepromMem(void); // return eeprom memory info
 
 void Display_InterMemMap(void);
+
+static inline void MagicKey_Update(void)
+{
+    NoInitMem()->Start=MAGIC_START_KEY;
+    NoInitMem()->Stop=MAGIC_STOP_KEY;
+}
 
 #endif

@@ -1,14 +1,14 @@
 #include "app_common.h"
-#include "app_icsp.h"
+#include "app_uart.h"
 #include "hardware.h"
 #include "vcp.h"
 
-void APP_UART_Init(void)
+appstate_t APP_UART_Tasks(void)
 {
-    
+    return APP_STATE_BUSY;
 }
 
-void APP_UART_Tasks(void)
+void APP_UART_Init(void)
 {
     
 }
