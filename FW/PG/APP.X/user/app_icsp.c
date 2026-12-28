@@ -16,6 +16,33 @@ static struct
     uint8_t DoNext;
 } __attribute_packed__ TaskCxt;
 
+void MCLR_PinSet(uint8_t mode)
+{
+    if(mode==PIN_HVP)
+    {
+        TG_MCLR_SetHigh(); // pull low first
+        VPP_EN_SetHigh();
+        TG_MCLR_SetLow();
+    }
+    else if(mode==PIN_HIGH)
+    {
+        if(VPP_EN_GetValue()>0)
+        {
+            VPP_EN_SetLow();
+            TG_MCLR_SetHigh(); // pull low first
+        }
+
+        TG_MCLR_SetLow();
+    }
+    else
+    {
+        if(VPP_EN_GetValue()>0)
+            VPP_EN_SetLow();
+
+        TG_MCLR_SetLow();
+    }
+}
+
 appstate_t APP_ICSP_Tasks(void) // <editor-fold defaultstate="collapsed" desc="APP ICSP task">
 {
     return APP_STATE_BUSY;

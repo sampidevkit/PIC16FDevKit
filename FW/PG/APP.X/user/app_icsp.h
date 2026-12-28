@@ -5,6 +5,11 @@
 #include "app_common.h"
 #include "project_cfg.h"
 
+#define PIN_LOW 0
+#define PIN_HIGH 1
+#define PIN_HVP 2
+void MCLR_PinSet(uint8_t mode);
+
 void APP_ICSP_Init(void);
 appstate_t APP_ICSP_Tasks(void);
 

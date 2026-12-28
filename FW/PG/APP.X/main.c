@@ -136,6 +136,8 @@ int main(void) // <editor-fold defaultstate="collapsed" desc="Main">
 
             case HOLD_PRESS:
             {
+                NoInitMem()->Boot=BOOT_KEY;
+                SoftReset();
                 break;
             }
 

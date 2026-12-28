@@ -25,6 +25,7 @@
 #define MAGIC_START_KEY     0x55AA
 #define MAGIC_STOP_KEY      0xAA55
 #define MAGIC_EXCEPT_KEY    0x5A5A
+#define BOOT_KEY            0xA5A5
 
 typedef struct {
     uint32_t BEGIN_ADDR;
@@ -35,8 +36,7 @@ typedef struct {
 typedef struct {
     uint16_t Start;
     uint32_t RtccTs;
-    uint8_t BootCnt;
-    uint8_t AppCnt;
+    uint16_t Boot;
     uint16_t Except;
     uint16_t Stop;
 } __attribute_packed__ noinit_t;

@@ -57,7 +57,7 @@ static bool BLD_TRIG_GetValue(void) // <editor-fold defaultstate="collapsed" des
     if(BT_FNC_N_GetValue()==0)
         return 1;
 
-    if(NoInitMem()->BootCnt==0xAA)
+    if(NoInitMem()->Boot==BOOT_KEY)
         return 1;
 
     return 0;
@@ -298,9 +298,9 @@ void BLD_Tasks(void) // <editor-fold defaultstate="collapsed" desc="BLD task">
         default:
         {
             LED_BUSY_SetLow();
-            NoInitMem()->BootCnt=0x00;
+            NoInitMem()->Boot=0x0000;
             Jump2App();
-            NoInitMem()->BootCnt=0xAA;
+            NoInitMem()->Boot=BOOT_KEY;
             SoftReset();
             while(1);
         }
@@ -323,7 +323,7 @@ void BLD_Init(void) // <editor-fold defaultstate="collapsed" desc="BLD init">
     {
         LED_TGRDY_SetLow();
         Jump2App();
-        NoInitMem()->BootCnt=0xAA;
+        NoInitMem()->Boot=BOOT_KEY;
         SoftReset();
         while(1);
     }
