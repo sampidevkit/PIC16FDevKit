@@ -2,7 +2,7 @@
 
 manifest_file_version: 1.0.0
 project: VCP
-creation_date: 2026-12-27T15:59:01.195+07:00[Asia/Bangkok]
+creation_date: 2026-12-28T15:26:31.854+07:00[Asia/Bangkok]
 operating_system: Windows 10
 mcc_mode: Standalone
 mcc_mode_version: 5.7.2
@@ -33,6 +33,7 @@ modules:
 - {name: '@mchp-mcc/scf-avr8-rtc-v1', type: MELODY, version: 4.3.1}
 - {name: '@mchp-mcc/scf-avr8-slpctrl-v1', type: MELODY, version: 3.1.0}
 - {name: '@mchp-mcc/scf-avr8-syscfg-v1', type: MELODY, version: 1.0.1}
+- {name: '@mchp-mcc/scf-avr8-tca-v1', type: MELODY, version: 7.1.0}
 - {name: '@mchp-mcc/scf-avr8-twi-v1', type: MELODY, version: 8.2.1}
 - {name: '@mchp-mcc/scf-avr8-usart-v1', type: MELODY, version: 10.3.1}
 - {name: '@mchp-mcc/scf-avr8-usb-v1', type: MELODY, version: 1.0.0}

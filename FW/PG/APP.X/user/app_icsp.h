@@ -8,7 +8,8 @@
 #define PIN_LOW 0
 #define PIN_HIGH 1
 #define PIN_HVP 2
-void MCLR_PinSet(uint8_t mode);
+#define PIN_PULSE_LOW 3
+bool MCLR_PinSet(uint8_t mode);
 
 void APP_ICSP_Init(void);
 appstate_t APP_ICSP_Tasks(void);

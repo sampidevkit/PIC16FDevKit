@@ -48,6 +48,7 @@ void SYSTEM_Initialize(void)
     PIN_MANAGER_Initialize();
     ADC0_Initialize();
     I2C0_Client_Initialize();
+    TCA0_Initialize();
     USB0_Initialize();
     (void) BOD_Initialize();
     (void) WDT_Initialize();

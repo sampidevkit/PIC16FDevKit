@@ -9,7 +9,6 @@
 #include "app_common.h"
 #include "misc/util.h"
 #include "misc/button.h"
-#include "misc/indicator.h"
 
 ISR(BADISR_vect) // <editor-fold defaultstate="collapsed" desc="System Exception">
 {
@@ -98,11 +97,12 @@ public void System_Display(void) // <editor-fold defaultstate="collapsed" desc="
 int main(void) // <editor-fold defaultstate="collapsed" desc="Main">
 {
     static bt_cxt_t BtCxt;
+    static tick_t Tdelay=990;
+    static tick_timer_t TickLed=TICK_INIT_VAL;
 
     SYSTEM_Initialize();
     RTC_SetPITIsrCallback(RTCC_PPS_IsrCb);
     Tick_Timer_Init(NULL);
-    Indicator_Init();
     BUTTON_Init(&BtCxt, NULL, NULL, NULL);
     VCP_Init();
     VOLT_MONI_Init();
@@ -111,12 +111,31 @@ int main(void) // <editor-fold defaultstate="collapsed" desc="Main">
 
     while(1)
     {
+        int8_t stt;
+
         ClrWdt();
         VCP_Tasks();
         VOLT_MONI_Tasks();
-        Indicator_Tasks(NULL);
 
-        if(APP_ICSP_Tasks()==APP_STATE_ERROR)
+        if(Tick_Timer_Is_Over_Ms(TickLed, Tdelay))
+        {
+            if(LED_BUSY_GetValue()>0)
+            {
+                LED_BUSY_SetLow();
+                Tdelay=990;
+            }
+            else
+            {
+                LED_BUSY_SetHigh();
+                Tdelay=10;
+            }
+        }
+
+        stt=APP_ICSP_Tasks();
+
+        if(stt==APP_STATE_BUSY)
+            continue;
+        else if(stt==APP_STATE_ERROR)
             break;
 
         if(APP_UART_Tasks()==APP_STATE_ERROR)
@@ -126,6 +145,7 @@ int main(void) // <editor-fold defaultstate="collapsed" desc="Main">
         {
             case SINGLE_PRESS:
             {
+                MCLR_PinSet(PIN_PULSE_LOW);
                 break;
             }
 

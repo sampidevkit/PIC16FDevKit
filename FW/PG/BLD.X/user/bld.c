@@ -10,9 +10,6 @@
 
 #include "common/debug.h"
 
-#define CRC16_CCITT_POLY  0x1021U
-#define CRC16_CCITT_INIT  0xFFFFU
-
 typedef enum
 {
     WAIT_PORT_OPEN=0,
@@ -61,40 +58,6 @@ static bool BLD_TRIG_GetValue(void) // <editor-fold defaultstate="collapsed" des
         return 1;
 
     return 0;
-} // </editor-fold>
-
-static uint16_t crc16_ccitt_update(uint16_t crc, const uint8_t *data, uint16_t len) // <editor-fold defaultstate="collapsed" desc="CRC16-CCITT">
-{
-    if((data==NULL)||(len==0U))
-    {
-        return crc;
-    }
-
-    const uint8_t *p=data;
-
-    while(len-- >0U)
-    {
-        crc^=(uint16_t) (*p++)<<8;
-
-        for(uint8_t bit=0U; bit<8U; bit++)
-        {
-            if((crc&0x8000U)!=0U)
-            {
-                crc=(uint16_t) ((crc<<1) ^ CRC16_CCITT_POLY);
-            }
-            else
-            {
-                crc=(uint16_t) (crc<<1);
-            }
-        }
-    }
-
-    return crc;
-} // </editor-fold>
-
-static uint16_t crc16_ccitt_calc(const uint8_t *data, uint16_t len) // <editor-fold defaultstate="collapsed" desc="CRC16-CCITT Calculation">
-{
-    return crc16_ccitt_update(CRC16_CCITT_INIT, data, len);
 } // </editor-fold>
 
 static void Jump2App(void) // <editor-fold defaultstate="collapsed" desc="Jump to application">
