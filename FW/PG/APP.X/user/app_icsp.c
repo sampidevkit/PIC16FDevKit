@@ -83,6 +83,11 @@ static void MCLR_PinHigh(void)
     TG_MCLR_SetLow();
 }
 
+static void Delay_Done(void)
+{
+    TCA0_Stop();
+}
+
 static void TCA0_SetOVF_Callback(void (*pfnc)(void), uint16_t ms)
 {
     TCA0_OverflowCallbackRegister((TCA0_cb_t) pfnc);
@@ -199,12 +204,16 @@ static void icsp_sendcmd(uint8_t cmd) // <editor-fold defaultstate="collapsed" d
 
         cmd<<=1;
     }
+
+    TG_PGD_SetDigitalInput();
 } // </editor-fold>
 
 static void icsp_senddata(uint16_t data) // <editor-fold defaultstate="collapsed" desc="Send 16-bit data">
 {
     data<<=1; // add stop bit
     data&=0x7FFF; // add start bit
+    TG_PGD_SetLow();
+    TG_PGD_SetDigitalOutput();
 
     for(uint8_t i=0; i<16; i++)
     {
@@ -215,17 +224,27 @@ static void icsp_senddata(uint16_t data) // <editor-fold defaultstate="collapsed
 
         data<<=1;
     }
+
+    TG_PGD_SetDigitalInput();
 } // </editor-fold>
 
 static uint16_t icsp_getdata(void) // <editor-fold defaultstate="collapsed" desc="Get 16-bit data">
 {
     uint16_t data=0;
+    uint16_t bitmask=1;
+
+    TG_PGD_SetDigitalInput();
 
     for(uint8_t i=0; i<16; i++)
     {
-        data<<=1;
-        data|=icsp_getbit();
+        if(icsp_getbit())
+            data|=bitmask;
+
+        bitmask<<=1;
     }
+
+    data&=0x7FFF; // Clear MSB & LSB
+    data>>=1; // Remove LSB
 
     return data;
 } // </editor-fold>
@@ -234,32 +253,103 @@ static void Load_Data_User_Program_Memory(uint16_t data) // <editor-fold default
 {
     icsp_sendcmd(0b010000);
     _delay_us(TDLY2);
-    icsp_senddata(data&0x7FFE); // LSB=MSB=0
+    icsp_senddata(data);
 } // </editor-fold>
 
 static void Load_Data_User_Data_Memory(uint16_t data) // <editor-fold defaultstate="collapsed" desc="LOAD DATA FOR USER DATA MEMORY COMMAND (PROGRAM/VERIFY)">
 {
     icsp_sendcmd(0b110000);
     _delay_us(TDLY2);
-    icsp_senddata(data&0x7FFE); // LSB=MSB=0
+    icsp_senddata(data);
 } // </editor-fold>
 
 static uint16_t Read_Data_User_Program_Memory(void) // <editor-fold defaultstate="collapsed" desc="READ DATA FROM PROGRAM MEMORY COMMAND (PROGRAM/VERIFY)">
 {
     icsp_sendcmd(0b001000);
     _delay_us(TDLY2);
-    icsp_senddata(data&); // LSB=MSB=0
+
+    return icsp_getdata();
 } // </editor-fold>
 
-bool EnterICSP(void)
+static uint16_t Read_Data_User_Data_Memory(void) // <editor-fold defaultstate="collapsed" desc="READ DATA FROM DATA MEMORY COMMAND (PROGRAM/VERIFY)">
+{
+    icsp_sendcmd(0b101000);
+    _delay_us(TDLY2);
+
+    return icsp_getdata();
+} // </editor-fold>
+
+static void Increase_Address(void) // <editor-fold defaultstate="collapsed" desc="INCREMENT ADDRESS COMMAND (PROGRAM/VERIFY)">
+{
+    icsp_sendcmd(0b011000);
+    _delay_us(TDLY2);
+} // </editor-fold>
+
+static bool Begin_Erase_Program(void) // <editor-fold defaultstate="collapsed" desc="BEGIN ERASE/PROGRAMING COMMAND (PROGRAM/VERIFY)">
+{
+    static bool done=1;
+
+    if(TCA0.SINGLE.CTRLA&TCA_SINGLE_ENABLE_bm) // TCA0 is on
+        return 0;
+
+    if(done==1)
+    {
+        done=0;
+        icsp_sendcmd(0b000100);
+        //_delay_us(TPROG2);
+        TCA0_SetOVF_Callback(Delay_Done, TPROG2/1000);
+        return 0;
+    }
+
+    done=1;
+    return 1;
+} // </editor-fold>
+
+static void Chip_Erase(void) // <editor-fold defaultstate="collapsed" desc="CHIP ERASE COMMAND (PROGRAM/VERIFY)">
+{
+    static bool done=1;
+
+    if(TCA0.SINGLE.CTRLA&TCA_SINGLE_ENABLE_bm) // TCA0 is on
+        return 0;
+
+    if(done==1)
+    {
+        done=0;
+        icsp_sendcmd(0b111110);
+        //_delay_us(TPROG3);
+        TCA0_SetOVF_Callback(Delay_Done, TPROG3/1000);
+        return 0;
+    }
+
+    done=1;
+    return 1;
+} // </editor-fold>
+
+static void End_Program(void) // <editor-fold defaultstate="collapsed" desc="END PROGRAMMING">
+{
+    icsp_sendcmd(0b101110);
+    _delay_us(TDLY2);
+} // </editor-fold>
+
+static void Load_Configuration(uint16_t data) // <editor-fold defaultstate="collapsed" desc="LOAD CONFIGURATION">
+{
+    icsp_sendcmd(0b000000);
+    _delay_us(TDLY2);
+    icsp_senddata(data);
+} // </editor-fold>
+
+bool EnterICSP(void) // <editor-fold defaultstate="collapsed" desc="Enter ICSP mode">
 {
     static uint8_t next=0;
+    uint16_t IDLocation[4];
+    uint16_t deviceID;
+    uint8_t i;
 
     switch(next)
     {
-        case 0:
+        case 0: // enable target MCU power, enter HVP
         {
-            VTG_EN_N_SetLow(); // enable target MCU power
+            VTG_EN_N_SetLow();
 
             if(MCLR_PinSet(PIN_HVP))
             {
@@ -270,15 +360,46 @@ bool EnterICSP(void)
             break;
         }
 
-        case 1:
+        case 1: // get chip ID
         {
+            Load_Configuration(); // Set PC=2000h
+
+            for(i=0; i<4; i++)
+            {
+                IDLocation[i]=Read_Data_User_Program_Memory();
+                Increase_Address(); // PC++
+            }
+
+            Increase_Address(); // PC=2004h
+            Increase_Address(); // PC=2005h
+            deviceID=Read_Data_User_Program_Memory();
+            deviceID>>=4;
+
+            if(deviceID==0b0011100010)
+            {
+                next=0;
+                return 1;
+            }
+
+            next++;
+            break;
+        }
+
+        case 2: // Exit HVP
+        default:
+        {
+            if(MCLR_PinSet(PIN_LOW))
+            {
+                next=0;
+                _delay_us(THLD0);
+            }
 
             break;
         }
     }
 
     return 0;
-}
+} // </editor-fold>
 
 appstate_t APP_ICSP_Tasks(void) // <editor-fold defaultstate="collapsed" desc="APP ICSP task">
 {
