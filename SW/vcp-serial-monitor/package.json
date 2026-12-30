@@ -1,0 +1,25 @@
+{
+  "name": "vcp-serial-monitor",
+  "displayName": "USB VCP Serial Monitor",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [
+    "onCommand:vcp.openMonitor"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "vcp.openMonitor",
+        "title": "VCP: Open Serial Monitor"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  }
+}
