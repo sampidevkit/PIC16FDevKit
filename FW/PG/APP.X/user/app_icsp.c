@@ -71,94 +71,29 @@ static uint8_t tmp8;
 static uint16_t tmp16;
 static uint32_t tmp32;
 
-static void MCLR_PinLow(void)
+static void MCLR_PinLow(void) // <editor-fold defaultstate="collapsed" desc="MCLR set low state">
 {
     TCA0_Stop();
     TG_MCLR_SetHigh();
-}
+} // </editor-fold>
 
-static void MCLR_PinHigh(void)
+static void MCLR_PinHigh(void) // <editor-fold defaultstate="collapsed" desc="MCLR set high state">
 {
     TCA0_Stop();
     TG_MCLR_SetLow();
-}
+} // </editor-fold>
 
-static void Delay_Done(void)
+static void Wait_TmrOvf(void) // <editor-fold defaultstate="collapsed" desc="Waiting for timer over flow">
 {
     TCA0_Stop();
-}
+} // </editor-fold>
 
-static void TCA0_SetOVF_Callback(void (*pfnc)(void), uint16_t ms)
+static void TCA0_SetOVF_Callback(void (*pfnc)(void), uint16_t ms) // <editor-fold defaultstate="collapsed" desc="TCA0_SetOVF_Callback">
 {
     TCA0_OverflowCallbackRegister((TCA0_cb_t) pfnc);
     TCA0_PeriodSet(TCA0_TICK_PER_MS*ms);
     TCA0_CounterSet(0);
     TCA0_Start();
-}
-
-bool MCLR_PinSet(uint8_t mode) // <editor-fold defaultstate="collapsed" desc="MCLR Pin function">
-{
-    static uint8_t lastMode=0xFF;
-
-    if(TCA0.SINGLE.CTRLA&TCA_SINGLE_ENABLE_bm) // TCA0 is on
-        return 0;
-
-    if(lastMode==PIN_PULSE_LOW)
-        lastMode=PIN_HIGH;
-
-    if(lastMode!=mode)
-    {
-        lastMode=mode;
-
-        switch(mode)
-        {
-            case PIN_HVP:
-            {
-                TG_MCLR_SetHigh(); // pull low first
-                VPP_EN_SetHigh();
-                // Delay 100ms then set low
-                TCA0_SetOVF_Callback(MCLR_PinLow, 100);
-                break;
-            }
-
-            case PIN_HIGH:
-            {
-                if(VPP_EN_GetValue()>0)
-                {
-                    VPP_EN_SetLow();
-                    TG_MCLR_SetHigh();
-                    TCA0_SetOVF_Callback(MCLR_PinLow, 100);
-                }
-                else
-                    TG_MCLR_SetLow();
-                break;
-            }
-
-            case PIN_LOW:
-            {
-                if(VPP_EN_GetValue()>0)
-                    VPP_EN_SetLow();
-
-                TG_MCLR_SetHigh();
-                break;
-            }
-
-            case PIN_PULSE_LOW:
-            default:
-            {
-                if(VPP_EN_GetValue()>0)
-                    VPP_EN_SetLow();
-
-                TG_MCLR_SetHigh();
-                TCA0_SetOVF_Callback(MCLR_PinHigh, 500);
-                break;
-            }
-        }
-
-        return 0;
-    }
-
-    return 1;
 } // </editor-fold>
 
 static void icsp_sendbit(bool pgd) // <editor-fold defaultstate="collapsed" desc="Send 1 bit">
@@ -297,7 +232,7 @@ static bool Begin_Erase_Program(void) // <editor-fold defaultstate="collapsed" d
         done=0;
         icsp_sendcmd(0b000100);
         //_delay_us(TPROG2);
-        TCA0_SetOVF_Callback(Delay_Done, TPROG2/1000);
+        TCA0_SetOVF_Callback(Wait_TmrOvf, TPROG2/1000);
         return 0;
     }
 
@@ -317,7 +252,7 @@ static void Chip_Erase(void) // <editor-fold defaultstate="collapsed" desc="CHIP
         done=0;
         icsp_sendcmd(0b111110);
         //_delay_us(TPROG3);
-        TCA0_SetOVF_Callback(Delay_Done, TPROG3/1000);
+        TCA0_SetOVF_Callback(Wait_TmrOvf, TPROG3/1000);
         return 0;
     }
 
@@ -338,7 +273,7 @@ static void Load_Configuration(uint16_t data) // <editor-fold defaultstate="coll
     icsp_senddata(data);
 } // </editor-fold>
 
-bool EnterICSP(void) // <editor-fold defaultstate="collapsed" desc="Enter ICSP mode">
+static bool EnterICSP(void) // <editor-fold defaultstate="collapsed" desc="Enter ICSP mode">
 {
     static uint8_t next=0;
     uint16_t IDLocation[4];
@@ -399,6 +334,71 @@ bool EnterICSP(void) // <editor-fold defaultstate="collapsed" desc="Enter ICSP m
     }
 
     return 0;
+} // </editor-fold>
+
+bool MCLR_PinSet(uint8_t mode) // <editor-fold defaultstate="collapsed" desc="MCLR Pin function">
+{
+    static uint8_t lastMode=0xFF;
+
+    if(TCA0.SINGLE.CTRLA&TCA_SINGLE_ENABLE_bm) // TCA0 is on
+        return 0;
+
+    if(lastMode==PIN_PULSE_LOW)
+        lastMode=PIN_HIGH;
+
+    if(lastMode!=mode)
+    {
+        lastMode=mode;
+
+        switch(mode)
+        {
+            case PIN_HVP:
+            {
+                TG_MCLR_SetHigh(); // pull low first
+                VPP_EN_SetHigh();
+                // Delay 100ms then set low
+                TCA0_SetOVF_Callback(MCLR_PinLow, 100);
+                break;
+            }
+
+            case PIN_HIGH:
+            {
+                if(VPP_EN_GetValue()>0)
+                {
+                    VPP_EN_SetLow();
+                    TG_MCLR_SetHigh();
+                    TCA0_SetOVF_Callback(MCLR_PinLow, 100);
+                }
+                else
+                    TG_MCLR_SetLow();
+                break;
+            }
+
+            case PIN_LOW:
+            {
+                if(VPP_EN_GetValue()>0)
+                    VPP_EN_SetLow();
+
+                TG_MCLR_SetHigh();
+                break;
+            }
+
+            case PIN_PULSE_LOW:
+            default:
+            {
+                if(VPP_EN_GetValue()>0)
+                    VPP_EN_SetLow();
+
+                TG_MCLR_SetHigh();
+                TCA0_SetOVF_Callback(MCLR_PinHigh, 500);
+                break;
+            }
+        }
+
+        return 0;
+    }
+
+    return 1;
 } // </editor-fold>
 
 appstate_t APP_ICSP_Tasks(void) // <editor-fold defaultstate="collapsed" desc="APP ICSP task">

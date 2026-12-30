@@ -11,6 +11,7 @@ queuelogs/
 _build/
 cmake/
 *-backups/
+out/
 
 \#auto_saved_files\#
 !spec/\#auto_saved_files\#
